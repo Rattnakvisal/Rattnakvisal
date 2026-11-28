@@ -1,10 +1,10 @@
 ![Chun Rattnakvisal — Full-stack and mobile developer](assets/profile-header-motion.gif)
 
-# សួស្តី! I'm Visal
+# Hi, I'm Visal
 
 **Full-stack & mobile developer · Phnom Penh, Cambodia**
 
-I turn everyday workflows into useful web and mobile applications, from the interface and API to the database behind them.
+I build web and mobile apps for everyday work, connecting easy-to-use interfaces with APIs and databases.
 
 **[Portfolio](https://portfolio-gvmm.onrender.com/)** · **[LinkedIn](https://www.linkedin.com/in/chun-rattnakvisal-3a24a0361/)** · **[Email me](mailto:rattnakvisalchun@gmail.com)**
 
@@ -17,8 +17,6 @@ Open to **junior developer roles, internships, and project collaboration**.
 - **What I build:** Business applications, REST APIs, and Flutter mobile experiences.
 - **Main stack:** Laravel, ASP.NET Core, React, Flutter, and relational databases.
 - **Currently learning:** Java & Spring Boot, system design, automated testing, and CI/CD.
-
-ខ្ញុំឈ្មោះ **Chun Rattnakvisal (វិសាល)**។ ខ្ញុំចូលចិត្តបង្កើតគេហទំព័រ និងកម្មវិធីទូរស័ព្ទដែលងាយស្រួលប្រើ ដោយភ្ជាប់ UI, API និង database ឱ្យដំណើរការជាមួយគ្នា។
 
 ## Featured project · WorkMind
 
