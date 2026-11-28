@@ -1,199 +1,109 @@
-<!-- GitHub profile for Rattnakvisal. Keep the assets folder beside this file. -->
+![Chun Rattnakvisal — Full-stack and mobile developer](assets/profile-header.png)
 
-<p align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="./assets/banner-mobile.svg" />
-    <img src="./assets/banner.svg" width="100%" alt="Chun Rattnakvisal — Full-stack and mobile developer. Laravel, ASP.NET Core, React, and Flutter." />
-  </picture>
-</p>
+# សួស្តី! I'm Visal
 
-<p align="center">
-  Building practical software with thoughtful interfaces and clear business logic.
-</p>
+**Full-stack & mobile developer · Phnom Penh, Cambodia**
 
-<p align="center">
-  <a href="https://portfolio-gvmm.onrender.com/"><b>Portfolio ↗</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/chun-rattnakvisal-3a24a0361/"><b>LinkedIn ↗</b></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:rattnakvisalchun@gmail.com"><b>Email me ↗</b></a>
-</p>
+I turn everyday workflows into useful web and mobile applications, from the interface and API to the database behind them.
 
-<p align="center">
-  <sub>Phnom Penh, Cambodia &nbsp; / &nbsp; Open to junior roles, internships, and collaboration</sub>
-</p>
+**[Portfolio](https://portfolio-gvmm.onrender.com/)** · **[LinkedIn](https://www.linkedin.com/in/chun-rattnakvisal-3a24a0361/)** · **[Email me](mailto:rattnakvisalchun@gmail.com)**
 
----
+Open to **junior developer roles, internships, and project collaboration**.
 
-## About me
+## A little about me
 
-**សួស្តី! I'm Visal**, a Business Information Technology student at **ACLEDA University of Business**. I build web applications, backend systems, and mobile apps, connecting the interface, application logic, and database into a useful product.
-
-My work spans task management, education, library operations, retail, and e-commerce. I enjoy turning everyday workflows into software that is easier to use and maintain.
-
+- **Education:** Business Information Technology at ACLEDA University of Business.
 - **Experience:** Software Developer Intern at ACLEDA University of Business.
-- **Core focus:** Laravel, ASP.NET Core, REST APIs, relational databases, and Flutter.
-- **Growing in:** Java and Spring Boot, system design, automated testing, and CI/CD.
+- **What I build:** Business applications, REST APIs, and Flutter mobile experiences.
+- **Main stack:** Laravel, ASP.NET Core, React, Flutter, and relational databases.
+- **Currently learning:** Java & Spring Boot, system design, automated testing, and CI/CD.
 
-<details>
-<summary><b>អំពីខ្ញុំជាភាសាខ្មែរ</b></summary>
+ខ្ញុំឈ្មោះ **Chun Rattnakvisal (វិសាល)**។ ខ្ញុំចូលចិត្តបង្កើតគេហទំព័រ និងកម្មវិធីទូរស័ព្ទដែលងាយស្រួលប្រើ ដោយភ្ជាប់ UI, API និង database ឱ្យដំណើរការជាមួយគ្នា។
 
-ខ្ញុំឈ្មោះ **Chun Rattnakvisal (វិសាល)** ជានិស្សិតផ្នែក Business Information Technology នៅ **សាកលវិទ្យាល័យ អេស៊ីលីដា ពាណិជ្ជសាស្ត្រ**។ ខ្ញុំបង្កើតគេហទំព័រ ប្រព័ន្ធ backend និងកម្មវិធីទូរស័ព្ទ ដោយយកចិត្តទុកដាក់លើភាពងាយស្រួលប្រើ រចនាសម្ព័ន្ធទិន្នន័យ និងកូដដែលងាយថែទាំ។
+## Featured project · WorkMind
 
-គម្រោងរបស់ខ្ញុំរួមមានប្រព័ន្ធគ្រប់គ្រងកិច្ចការ សាលារៀន បណ្ណាល័យ ហាងកាហ្វេ និងហាងទំនិញអនឡាញ។ ខ្ញុំបើកចំហចំពោះឱកាសការងារ junior developer កម្មសិក្សា និងការសហការលើគម្រោង។
-
-</details>
-
-## Featured project
-
-<a href="https://github.com/Rattnakvisal/Task-Manager">
-  <img src="./assets/workmind.svg" width="100%" alt="WorkMind — Task management across a Laravel web app and a Flutter Android app, connected through authenticated APIs. Project illustration." />
-</a>
+[![WorkMind — Laravel web workspace, authenticated API, and Flutter Android app. Architecture illustration.](assets/workmind-overview.png)](https://github.com/Rattnakvisal/Task-Manager)
 
 ### [WorkMind — Task Manager](https://github.com/Rattnakvisal/Task-Manager)
 
-A personal productivity app with a **Laravel web workspace** and a **Flutter Android app**. It brings tasks, calendars, priorities, and AI-assisted planning into one workflow.
+A productivity app connecting a **Laravel web workspace** with a **Flutter Android app**.
 
-- **Organize work:** Kanban, list, and grid views; due dates, priorities, and checklists.
-- **Connect web and mobile:** Private user workspaces and Sanctum token authentication for the mobile API.
-- **Plan with AI:** Gemini-powered assistance, task enhancement, and checklist breakdowns in English or Khmer.
+- **Organize:** Kanban, list, and grid views with priorities, due dates, calendars, and checklists.
+- **Stay connected:** Private user workspaces and Sanctum token authentication for the mobile API.
+- **Plan with AI:** Gemini-assisted planning, task enhancement, and checklist breakdowns in English or Khmer.
 
-<sub><code>Laravel</code> &nbsp; <code>Flutter / Dart</code> &nbsp; <code>Tailwind CSS</code> &nbsp; <code>SQLite</code> &nbsp; <code>REST APIs</code> &nbsp; <code>Gemini</code></sub>
+**Built with:** Laravel · Flutter / Dart · Tailwind CSS · SQLite · REST APIs · Gemini
+
+**[Explore the code](https://github.com/Rattnakvisal/Task-Manager)** · **[Android app guide](https://github.com/Rattnakvisal/Task-Manager/blob/master/mobile/README.md)**
 
 ## Selected work
 
-<table>
-<tr>
-<td width="50%" valign="top">
+### 01 · [Library Management](https://github.com/Rattnakvisal/Library-Management-system)
 
-### Library Management
+**Internship project · ASP.NET Core**
 
-<sub>INTERNSHIP PROJECT &nbsp; / &nbsp; ASP.NET CORE</sub>
+[![Library Management System interface](assets/library-preview.jpg)](https://github.com/Rattnakvisal/Library-Management-system)
 
-<a href="https://github.com/Rattnakvisal/Library-Management-system">
-  <img src="./assets/library.png" width="100%" alt="Library Management System interface" />
-</a>
+Book cataloging, reservations, borrowing, returns, and fines in dedicated admin, librarian, and reader workspaces. Includes Identity authentication, email confirmation, and circulation reports.
 
-A connected workflow for cataloging books, managing reservations, and tracking borrowing, returns, and fines.
+**C# · ASP.NET Core · Entity Framework Core · SQL Server**
 
-- Admin, librarian, and reader workspaces
-- Identity authentication and email confirmation
-- Borrowing and fine collection reports
+### 02 · [School Management](https://github.com/Rattnakvisal/school-management-system)
 
-<sub><code>C#</code> · <code>ASP.NET Core</code> · <code>EF Core</code> · <code>SQL Server</code></sub>
+**Education platform · Laravel**
 
-**[Explore repository →](https://github.com/Rattnakvisal/Library-Management-system)**
+[![School Management System interface](assets/school-preview.jpg)](https://github.com/Rattnakvisal/school-management-system)
 
-</td>
-<td width="50%" valign="top">
+School operations for administrators, staff, teachers, and students: classes, attendance, assignments, grades, payments, and PDF/Excel reports, with role-based access and Telegram OTP login.
 
-### School Management
+**Laravel · MySQL · Tailwind CSS · Docker**
 
-<sub>EDUCATION PLATFORM &nbsp; / &nbsp; LARAVEL</sub>
+### 03 · [Coffee POS](https://github.com/Rattnakvisal/Coffee-System)
 
-<a href="https://github.com/Rattnakvisal/school-management-system">
-  <img src="./assets/school.png" width="100%" alt="School Management System interface" />
-</a>
+**Retail operations · Laravel**
 
-A school operations platform with dedicated workspaces for administrators, staff, teachers, and students.
+[![Coffee shop point-of-sale interface](assets/coffee-preview.jpg)](https://github.com/Rattnakvisal/Coffee-System)
 
-- Classes, attendance, assignments, and grades
-- Payments, reports, and PDF/Excel exports
-- Role-based access and Telegram OTP login
+Cashier checkout and daily business reporting with product options, discounts, order history, and cashier attendance. Supports USD/KHR cash and manual KHQR payment confirmation.
 
-<sub><code>Laravel</code> · <code>MySQL</code> · <code>Tailwind CSS</code> · <code>Docker</code></sub>
+**Laravel · MySQL · Tailwind CSS · Docker**
 
-**[Explore repository →](https://github.com/Rattnakvisal/school-management-system)**
+### 04 · [MyBrand E-Commerce](https://github.com/Rattnakvisal/MyBrand_Ecommerce)
 
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
+**Online storefront · PHP**
 
-### Coffee POS
+[![MyBrand e-commerce storefront](assets/ecommerce-preview.jpg)](https://github.com/Rattnakvisal/MyBrand_Ecommerce)
 
-<sub>RETAIL OPERATIONS &nbsp; / &nbsp; LARAVEL</sub>
+A customer storefront and admin dashboard covering product browsing, cart, checkout, order management, and payment analytics, with PHP/PDO data access.
 
-<a href="https://github.com/Rattnakvisal/Coffee-System">
-  <img src="./assets/coffee.png" width="100%" alt="Coffee shop point-of-sale interface" />
-</a>
+**PHP · MySQL · JavaScript · Tailwind CSS**
 
-A coffee shop management system that connects cashier checkout with daily business reporting.
+**[Browse all repositories →](https://github.com/Rattnakvisal?tab=repositories)**
 
-- Product options, discounts, and order history
-- USD/KHR cash and manual KHQR confirmation
-- Admin reports and cashier attendance
+## My toolkit
 
-<sub><code>Laravel</code> · <code>MySQL</code> · <code>Tailwind CSS</code> · <code>Docker</code></sub>
+- **Backend:** PHP, Laravel, C#, ASP.NET Core, REST APIs
+- **Frontend:** JavaScript, TypeScript, React, HTML, CSS, Tailwind CSS, Bootstrap
+- **Mobile:** Flutter, Dart, Firebase
+- **Databases:** MySQL, SQL Server, PostgreSQL, SQLite
+- **Development tools:** Git, GitHub, Docker, Postman, Figma, Vite, Composer
 
-**[Explore repository →](https://github.com/Rattnakvisal/Coffee-System)**
+## How I work
 
-</td>
-<td width="50%" valign="top">
+1. **Understand the workflow:** Identify the people, tasks, and business rules.
+2. **Build the foundation:** Model data, validation, authentication, and permissions.
+3. **Connect the experience:** Bring the interface, application logic, and APIs together.
+4. **Check and improve:** Test important behavior, review edge cases, and document setup.
 
-### MyBrand E-Commerce
+## Let's build something useful
 
-<sub>ONLINE STOREFRONT &nbsp; / &nbsp; PHP</sub>
+I'm looking for a team where I can contribute, keep learning, and grow as a developer. Reach out about a junior role, an internship, or a project we could build together.
 
-<a href="https://github.com/Rattnakvisal/MyBrand_Ecommerce">
-  <img src="./assets/ecommerce.png" width="100%" alt="MyBrand e-commerce storefront" />
-</a>
+- **Email:** [rattnakvisalchun@gmail.com](mailto:rattnakvisalchun@gmail.com)
+- **LinkedIn:** [Chun Rattnakvisal](https://www.linkedin.com/in/chun-rattnakvisal-3a24a0361/)
+- **Portfolio:** [Explore my work](https://portfolio-gvmm.onrender.com/)
+- **GitHub:** [Contributions & recent activity](https://github.com/Rattnakvisal)
 
-An online shop connecting the customer shopping experience with an admin dashboard.
+---
 
-- Product browsing, cart, and checkout
-- Order management and payment analytics
-- Relational data access with PHP and PDO
-
-<sub><code>PHP</code> · <code>MySQL</code> · <code>JavaScript</code> · <code>Tailwind CSS</code></sub>
-
-**[Explore repository →](https://github.com/Rattnakvisal/MyBrand_Ecommerce)**
-
-</td>
-</tr>
-</table>
-
-<p align="center">
-  <a href="https://github.com/Rattnakvisal?tab=repositories"><b>Browse all repositories →</b></a>
-</p>
-
-## Technologies
-
-| Area | Technologies I work with |
-| :-- | :-- |
-| **Backend** | PHP · Laravel · C# · ASP.NET Core · REST APIs |
-| **Frontend** | JavaScript · TypeScript · React · HTML · CSS · Tailwind CSS · Bootstrap |
-| **Mobile** | Flutter · Dart · Firebase |
-| **Data** | MySQL · SQL Server · PostgreSQL · SQLite · Redis |
-| **Tools** | Git · GitHub · Docker · Postman · Figma · Vite · Composer |
-
-## How I approach a project
-
-1. **Understand the workflow.** Identify who uses the system and what they need to accomplish.
-2. **Design the foundation.** Model data relationships, validation, authentication, and permissions.
-3. **Build the experience.** Connect responsive interfaces with clear application logic and APIs.
-4. **Check and improve.** Test important behavior, review edge cases, and document setup.
-
-<details>
-<summary><b>Current learning &amp; GitHub activity</b></summary>
-
-- **Java & Spring Boot:** REST services and backend architecture.
-- **System design:** Clear boundaries between application responsibilities.
-- **PostgreSQL & Redis:** Query performance, indexing, and caching.
-- **Testing & delivery:** Automated checks, Docker, and CI/CD workflows.
-
-[View my contributions and recent activity on GitHub →](https://github.com/Rattnakvisal?tab=overview)
-
-</details>
-
-## Let's connect
-
-I'm looking for opportunities to contribute to useful software, learn from a team, and grow as a developer. If you're hiring for a **junior developer role**, offering an **internship**, or building a project we could work on together, I'd be happy to hear from you.
-
-**[rattnakvisalchun@gmail.com](mailto:rattnakvisalchun@gmail.com)** &nbsp; · &nbsp; [LinkedIn](https://www.linkedin.com/in/chun-rattnakvisal-3a24a0361/) &nbsp; · &nbsp; [Portfolio](https://portfolio-gvmm.onrender.com/)
-
-<br />
-
-<p align="center">
-  <img src="./assets/footer.svg" width="100%" alt="Thoughtful interfaces. Clear logic. Continuous improvement. Based in Cambodia." />
-</p>
+**Thoughtful interfaces. Clear logic. Continuous improvement.**

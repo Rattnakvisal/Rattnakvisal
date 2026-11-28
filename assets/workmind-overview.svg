@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="440" viewBox="0 0 1280 440">
+  <defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#112c36"/><stop offset="1" stop-color="#111e32"/></linearGradient></defs>
+  <rect x="1" y="1" width="1278" height="438" rx="24" fill="url(#bg)" stroke="#315160" stroke-width="2"/>
+  <text x="56" y="96" fill="#f1f5f9" font-family="Segoe UI,Arial,sans-serif" font-size="64" font-weight="700" letter-spacing="-1">WorkMind</text>
+  <text x="57" y="153" fill="#9dbbc9" font-family="Segoe UI,Arial,sans-serif" font-size="30">One workflow. Web to mobile.</text>
+  <g font-family="Segoe UI,Arial,sans-serif" font-size="35" text-anchor="middle">
+    <rect x="56" y="218" width="370" height="150" rx="18" fill="#193845" stroke="#426675" stroke-width="2"/>
+    <path d="M56 251H426" stroke="#426675" stroke-width="2"/>
+    <circle cx="77" cy="235" r="4" fill="#5eead4"/><circle cx="93" cy="235" r="4" fill="#7297a5"/><circle cx="109" cy="235" r="4" fill="#7297a5"/>
+    <text x="241" y="301" fill="#e5f0f6" font-weight="600">Web</text>
+    <text x="241" y="341" fill="#9dbbc9" font-size="27">Laravel</text>
+    <path d="M444 293H522m-12-9 12 9-12 9M758 293H836m-12-9 12 9-12 9" fill="none" stroke="#5eead4" stroke-width="3"/>
+    <rect x="542" y="250" width="196" height="86" rx="43" fill="#1c484d" stroke="#4a908b" stroke-width="2"/>
+    <text x="640" y="305" fill="#99f6e4" font-weight="600">API</text>
+    <rect x="854" y="218" width="370" height="150" rx="18" fill="#193845" stroke="#426675" stroke-width="2"/>
+    <rect x="999" y="231" width="80" height="5" rx="2.5" fill="#7297a5"/>
+    <text x="1039" y="301" fill="#e5f0f6" font-weight="600">Android</text>
+    <text x="1039" y="341" fill="#9dbbc9" font-size="27">Flutter</text>
+  </g>
+</svg>
