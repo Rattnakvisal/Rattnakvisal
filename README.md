@@ -1,4 +1,4 @@
-![Chun Rattnakvisal — Full-stack and mobile developer](assets/profile-header.png)
+![Chun Rattnakvisal — Full-stack and mobile developer](assets/profile-header-motion.gif)
 
 # សួស្តី! I'm Visal
 
@@ -37,6 +37,8 @@ A productivity app connecting a **Laravel web workspace** with a **Flutter Andro
 **[Explore the code](https://github.com/Rattnakvisal/Task-Manager)** · **[Android app guide](https://github.com/Rattnakvisal/Task-Manager/blob/master/mobile/README.md)** · [Still preview](assets/workmind-hero.jpg)
 
 ## Selected work
+
+![Library, education, coffee retail, and e-commerce project icons](assets/selected-work-motion.gif)
 
 ### 01 · [Library Management](https://github.com/Rattnakvisal/Library-Management-system)
 
@@ -90,6 +92,8 @@ A customer storefront and admin dashboard covering product browsing, cart, check
 
 ## How I work
 
+![Four steps: understand, design, build, and verify](assets/workflow-motion.gif)
+
 1. **Understand the workflow:** Identify the people, tasks, and business rules.
 2. **Build the foundation:** Model data, validation, authentication, and permissions.
 3. **Connect the experience:** Bring the interface, application logic, and APIs together.
@@ -104,6 +108,6 @@ I'm looking for a team where I can contribute, keep learning, and grow as a deve
 - **Portfolio:** [Explore my work](https://portfolio-gvmm.onrender.com/)
 - **GitHub:** [Contributions & recent activity](https://github.com/Rattnakvisal)
 
----
+![Teal and blue closing line](assets/contact-motion.gif)
 
 **Thoughtful interfaces. Clear logic. Continuous improvement.**
