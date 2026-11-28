@@ -66,8 +66,16 @@ for _, target in images:
     elif file.suffix.lower() in {".jpg", ".jpeg"}:
         if not (data.startswith(b"\xff\xd8") and data.endswith(b"\xff\xd9")):
             errors.append(f"Invalid JPEG: {target}")
+    elif file.suffix.lower() == ".gif":
+        if (
+            len(data) < 14
+            or data[:6] not in {b"GIF87a", b"GIF89a"}
+            or not all(struct.unpack_from("<HH", data, 6))
+            or not data.endswith(b"\x3b")
+        ):
+            errors.append(f"Invalid GIF: {target}")
     else:
-        errors.append(f"Use PNG or JPEG for app compatibility: {target}")
+        errors.append(f"Use PNG, JPEG, or GIF for profile images: {target}")
 
 if total_bytes > 1_500_000:
     errors.append(f"Profile images exceed the 1.5 MB loading budget: {total_bytes:,} bytes")
@@ -75,4 +83,4 @@ if errors:
     print("\n".join(f"ERROR: {error}" for error in errors), file=sys.stderr)
     sys.exit(1)
 print(f"PASS: {len(images)} images, {len(set(references))} unique links; all local files exist")
-print(f"PASS: portable Markdown; PNG/JPEG checks; {total_bytes:,} image bytes")
+print(f"PASS: portable Markdown; PNG/JPEG/GIF checks; {total_bytes:,} image bytes")

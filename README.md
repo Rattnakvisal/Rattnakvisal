@@ -22,7 +22,7 @@ Open to **junior developer roles, internships, and project collaboration**.
 
 ## Featured project · WorkMind
 
-[![WorkMind — Laravel web workspace, authenticated API, and Flutter Android app. Architecture illustration.](assets/workmind-overview.png)](https://github.com/Rattnakvisal/Task-Manager)
+[![Work Mind app preview showing onboarding, the focus timer, and the daily plan](assets/workmind-hero.gif)](https://github.com/Rattnakvisal/Task-Manager)
 
 ### [WorkMind — Task Manager](https://github.com/Rattnakvisal/Task-Manager)
 
@@ -34,7 +34,7 @@ A productivity app connecting a **Laravel web workspace** with a **Flutter Andro
 
 **Built with:** Laravel · Flutter / Dart · Tailwind CSS · SQLite · REST APIs · Gemini
 
-**[Explore the code](https://github.com/Rattnakvisal/Task-Manager)** · **[Android app guide](https://github.com/Rattnakvisal/Task-Manager/blob/master/mobile/README.md)**
+**[Explore the code](https://github.com/Rattnakvisal/Task-Manager)** · **[Android app guide](https://github.com/Rattnakvisal/Task-Manager/blob/master/mobile/README.md)** · [Still preview](assets/workmind-hero.jpg)
 
 ## Selected work
 
