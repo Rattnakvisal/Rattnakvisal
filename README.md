@@ -20,7 +20,7 @@ Open to **junior developer roles, internships, and project collaboration**.
 
 ## Featured project · WorkMind
 
-[![Work Mind app preview showing onboarding, the focus timer, and the daily plan](assets/workmind-hero.gif)](https://github.com/Rattnakvisal/Task-Manager)
+[![Work Mind Android showcase with daily planning, task priorities, and progress tracking](assets/workmind-portfolio.gif)](https://github.com/Rattnakvisal/Task-Manager)
 
 ### [WorkMind — Task Manager](https://github.com/Rattnakvisal/Task-Manager)
 
@@ -32,7 +32,7 @@ A productivity app connecting a **Laravel web workspace** with a **Flutter Andro
 
 **Built with:** Laravel · Flutter / Dart · Tailwind CSS · SQLite · REST APIs · Gemini
 
-**[Explore the code](https://github.com/Rattnakvisal/Task-Manager)** · **[Android app guide](https://github.com/Rattnakvisal/Task-Manager/blob/master/mobile/README.md)** · [Still preview](assets/workmind-hero.jpg)
+**[Explore the code](https://github.com/Rattnakvisal/Task-Manager)** · **[Android app guide](https://github.com/Rattnakvisal/Task-Manager/blob/master/mobile/README.md)** · [Still preview](assets/workmind-portfolio.jpg)
 
 ## Selected work
 
@@ -42,7 +42,7 @@ A productivity app connecting a **Laravel web workspace** with a **Flutter Andro
 
 **Internship project · ASP.NET Core**
 
-[![Library Management System interface](assets/library-preview.jpg)](https://github.com/Rattnakvisal/Library-Management-system)
+[![Library Management System showcase with dashboard, book management, and user management screens](assets/library-portfolio.jpg)](https://github.com/Rattnakvisal/Library-Management-system)
 
 Book cataloging, reservations, borrowing, returns, and fines in dedicated admin, librarian, and reader workspaces. Includes Identity authentication, email confirmation, and circulation reports.
 
@@ -52,7 +52,7 @@ Book cataloging, reservations, borrowing, returns, and fines in dedicated admin,
 
 **Education platform · Laravel**
 
-[![School Management System interface](assets/school-preview.jpg)](https://github.com/Rattnakvisal/school-management-system)
+[![School Management System showcase with the admin dashboard and public website](assets/school-preview.jpg)](https://github.com/Rattnakvisal/school-management-system)
 
 School operations for administrators, staff, teachers, and students: classes, attendance, assignments, grades, payments, and PDF/Excel reports, with role-based access and Telegram OTP login.
 
@@ -62,7 +62,7 @@ School operations for administrators, staff, teachers, and students: classes, at
 
 **Retail operations · Laravel**
 
-[![Coffee shop point-of-sale interface](assets/coffee-preview.jpg)](https://github.com/Rattnakvisal/Coffee-System)
+[![Purr's Coffee showcase with point-of-sale, admin, and reporting screens](assets/coffee-preview.jpg)](https://github.com/Rattnakvisal/Coffee-System)
 
 Cashier checkout and daily business reporting with product options, discounts, order history, and cashier attendance. Supports USD/KHR cash and manual KHQR payment confirmation.
 
@@ -72,7 +72,7 @@ Cashier checkout and daily business reporting with product options, discounts, o
 
 **Online storefront · PHP**
 
-[![MyBrand e-commerce storefront](assets/ecommerce-preview.jpg)](https://github.com/Rattnakvisal/MyBrand_Ecommerce)
+[![MyBrand e-commerce admin dashboard showing user management](assets/ecommerce-preview.jpg)](https://github.com/Rattnakvisal/MyBrand_Ecommerce)
 
 A customer storefront and admin dashboard covering product browsing, cart, checkout, order management, and payment analytics, with PHP/PDO data access.
 
