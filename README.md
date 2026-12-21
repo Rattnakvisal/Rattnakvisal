@@ -2,7 +2,7 @@
 <a id="top"></a>
 
 <p align="center">
-  <img src="assets/hero-banner.svg" width="100%" alt="Chun Rattnakvisal — Full-Stack and Mobile Engineer based in Phnom Penh, Cambodia" />
+  <img src="assets/hero-banner.svg" width="100%" alt="Chun Rattnakvisal — Software Developer based in Phnom Penh, Cambodia" />
 </p>
 
 <p align="center">
@@ -54,7 +54,7 @@ exploring_next:
   - System Design & Clean Architecture
   - Automated Testing & CI/CD
 
-open_to: Full-stack & mobile engineering roles & collaboration
+open_to: Software Developer roles & collaboration
 ```
 
 I turn real operational workflows into dependable software — connecting responsive web and mobile interfaces to structured APIs, authentication, payments, and relational databases.
@@ -251,7 +251,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** with a **
 </p>
 
 <p align="center">
-  <img src="assets/footer-animated.svg" width="100%" alt="Build with care. Keep improving. Open to full-stack and mobile engineering roles and meaningful collaboration." />
+  <img src="assets/footer-animated.svg" width="100%" alt="Build with care. Keep improving. Open to Software Developer roles and meaningful collaboration." />
 </p>
 
 <p align="center">

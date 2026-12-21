@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Chun Rattnakvisal — Full-Stack and Mobile Developer</title>
-  <desc id="desc">Animated developer hero banner for Chun Rattnakvisal, based in Phnom Penh, Cambodia, building web apps, APIs, and Flutter mobile experiences.</desc>
+  <title id="title">Chun Rattnakvisal — Software Developer</title>
+  <desc id="desc">Animated developer hero banner for Chun Rattnakvisal, a Software Developer based in Phnom Penh, Cambodia, building web apps, APIs, and Flutter mobile experiences.</desc>
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#0B1222"/>
@@ -122,11 +122,11 @@
 
     <!-- Left column: Identity -->
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
-      <!-- Live status pill (confident positioning without junior/senior labels) -->
-      <rect x="62" y="48" width="386" height="30" rx="15" fill="#0F292E" stroke="#1F5152"/>
+      <!-- Live status pill -->
+      <rect x="62" y="48" width="408" height="30" rx="15" fill="#0F292E" stroke="#1F5152"/>
       <circle class="pulse-ring" cx="81" cy="63" r="5" fill="#2DD4BF"/>
       <circle class="pulse-dot" cx="81" cy="63" r="4.5" fill="#2DD4BF"/>
-      <text x="97" y="68" fill="#99F6E4" font-size="11.2" font-weight="600" letter-spacing="1.1">OPEN TO SOFTWARE ENGINEER ROLES &amp; COLLAB</text>
+      <text x="97" y="68" fill="#99F6E4" font-size="11.2" font-weight="600" letter-spacing="1.1">OPEN TO SOFTWARE DEVELOPER ROLES &amp; COLLAB</text>
 
       <!-- Subtle geometric Khmer-inspired diamond lattice watermark -->
       <g stroke="#5EEAD4" stroke-opacity="0.06" stroke-width="1" fill="none" transform="translate(560 18)">
@@ -138,7 +138,7 @@
 
       <!-- Name & subtitle (always full opacity so static/mobile renderers stay crisp) -->
       <text x="60" y="148" fill="#F8FAFC" font-size="56" font-weight="800" letter-spacing="-1.6">Chun Rattnakvisal<tspan fill="url(#name-dot)">.</tspan></text>
-      <text x="62" y="191" fill="#5EEAD4" font-size="22" font-weight="600">Full-Stack &amp; Mobile Engineer</text>
+      <text x="62" y="191" fill="#5EEAD4" font-size="22" font-weight="600">Software Developer</text>
       <text x="62" y="232" fill="#CBD5E1" font-size="18.5">Shipping end-to-end web apps, REST APIs, and Flutter mobile</text>
       <text x="62" y="258" fill="#94A3B8" font-size="18">products with clean architecture, auth, and pragmatic UX.</text>
 
