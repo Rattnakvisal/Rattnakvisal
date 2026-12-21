@@ -122,17 +122,25 @@
 
     <!-- Left column: Identity -->
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
-      <!-- Live status pill -->
-      <rect x="62" y="48" width="352" height="30" rx="15" fill="#0F292E" stroke="#1F5152"/>
+      <!-- Live status pill (confident positioning without junior/senior labels) -->
+      <rect x="62" y="48" width="386" height="30" rx="15" fill="#0F292E" stroke="#1F5152"/>
       <circle class="pulse-ring" cx="81" cy="63" r="5" fill="#2DD4BF"/>
       <circle class="pulse-dot" cx="81" cy="63" r="4.5" fill="#2DD4BF"/>
-      <text x="97" y="68" fill="#99F6E4" font-size="11.5" font-weight="600" letter-spacing="1.2">OPEN TO JUNIOR ROLES &amp; COLLABORATION</text>
+      <text x="97" y="68" fill="#99F6E4" font-size="11.2" font-weight="600" letter-spacing="1.1">OPEN TO SOFTWARE ENGINEER ROLES &amp; COLLAB</text>
+
+      <!-- Subtle geometric Khmer-inspired diamond lattice watermark -->
+      <g stroke="#5EEAD4" stroke-opacity="0.06" stroke-width="1" fill="none" transform="translate(560 18)">
+        <polygon points="80,0 160,80 80,160 0,80"/>
+        <polygon points="80,22 138,80 80,138 22,80"/>
+        <polygon points="80,44 116,80 80,116 44,80"/>
+        <circle cx="80" cy="80" r="10"/>
+      </g>
 
       <!-- Name & subtitle (always full opacity so static/mobile renderers stay crisp) -->
       <text x="60" y="148" fill="#F8FAFC" font-size="56" font-weight="800" letter-spacing="-1.6">Chun Rattnakvisal<tspan fill="url(#name-dot)">.</tspan></text>
-      <text x="62" y="191" fill="#5EEAD4" font-size="22" font-weight="600">Full-Stack &amp; Mobile Developer</text>
-      <text x="62" y="232" fill="#CBD5E1" font-size="18.5">Building connected web apps, REST APIs, and Flutter mobile</text>
-      <text x="62" y="258" fill="#94A3B8" font-size="18">experiences with clean architecture and thoughtful UX.</text>
+      <text x="62" y="191" fill="#5EEAD4" font-size="22" font-weight="600">Full-Stack &amp; Mobile Engineer</text>
+      <text x="62" y="232" fill="#CBD5E1" font-size="18.5">Shipping end-to-end web apps, REST APIs, and Flutter mobile</text>
+      <text x="62" y="258" fill="#94A3B8" font-size="18">products with clean architecture, auth, and pragmatic UX.</text>
 
       <!-- Location & role metadata -->
       <g fill="#94A3B8" font-size="13.5" font-weight="500">
@@ -164,7 +172,7 @@
         <circle cx="435" cy="16" r="3.5" fill="#4ADE80"/>
         <text x="446" y="20" fill="#E2E8F0">Spring Boot*</text>
       </g>
-      <text x="62" y="388" fill="#64748B" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif">* Currently deepening Java, Spring Boot, system design &amp; automated testing</text>
+      <text x="62" y="388" fill="#64748B" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif">* Expanding deeper into Java, Spring Boot, system design &amp; automated testing</text>
     </g>
 
     <!-- Right column: Floating animated code / terminal card -->
@@ -193,7 +201,7 @@
         <text x="24" y="140" fill="#94A3B8">{</text>
         <text x="40" y="164" fill="#7DD3FC">"handle"<tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"@Rattnakvisal"</tspan><tspan fill="#94A3B8">,</tspan></text>
         <text x="40" y="188" fill="#7DD3FC">"flagship"<tspan fill="#94A3B8">: </tspan><tspan fill="#C4B5FD">"WorkMind (Web + Android)"</tspan><tspan fill="#94A3B8">,</tspan></text>
-        <text x="40" y="212" fill="#7DD3FC">"repos"<tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">11</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">"live_apps"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">2</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="40" y="212" fill="#7DD3FC">"stack"<tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">"Laravel · .NET · Flutter"</tspan><tspan fill="#94A3B8">,</tspan></text>
         <text x="40" y="236" fill="#7DD3FC">"focus"<tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">["APIs", "UI", "AI", "SQL"]</tspan></text>
         <text x="24" y="260" fill="#94A3B8">}</text>
 

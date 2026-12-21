@@ -33,7 +33,7 @@
     <rect x="44" y="38" width="4" height="66" rx="2" fill="url(#faccent)"/>
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
       <text x="66" y="68" fill="#F8FAFC" font-size="25" font-weight="700">Build with care. Keep improving.</text>
-      <text x="66" y="96" fill="#94A3B8" font-size="14.5">Open to junior developer roles, internships &amp; meaningful collaboration.</text>
+      <text x="66" y="96" fill="#94A3B8" font-size="14.5">Open to full-stack &amp; mobile engineering roles and meaningful collaboration.</text>
     </g>
     <g font-family="'Cascadia Code', Consolas, monospace" font-size="11" fill="#64748B">
       <circle class="dot" cx="952" cy="108" r="3" fill="#2DD4BF"/>

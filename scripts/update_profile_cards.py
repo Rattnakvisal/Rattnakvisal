@@ -214,22 +214,28 @@ def build_stats_svg(user: dict, repos: list[dict], contrib_total: int | None, up
 
 def build_languages_svg(lang_totals: dict[str, int]) -> str:
     sorted_langs = sorted(lang_totals.items(), key=lambda kv: kv[1], reverse=True)
-    # Show top 6 languages across repos and compute percentages over the full total.
+    # Show top 6 languages across repos and compute percentages over the full byte total.
     grand_total = max(1, sum(v for _, v in sorted_langs))
     top = sorted_langs[:6]
+    other_langs = sorted_langs[6:]
+    other_bytes = sum(v for _, v in other_langs)
+    other_pct = (other_bytes / grand_total) * 100
 
-    # Stacked top progress bar segments
+    # Stacked top progress bar segments (include explicit "Other" slice so the bar totals 100%).
     bar_x = 26.0
     bar_w = 533.0
     segments = []
-    for name, val in top:
-        seg_w = max(4.0, (val / grand_total) * bar_w)
+    bar_items = list(top)
+    if other_bytes > 0:
+        bar_items.append(("Other", other_bytes))
+    for name, val in bar_items:
+        seg_w = max(3.0, (val / grand_total) * bar_w)
         if bar_x + seg_w > 26 + bar_w:
             seg_w = (26 + bar_w) - bar_x
         if seg_w <= 0:
             break
-        color = LANG_COLORS.get(name, "#94A3B8")
-        segments.append(f'<rect x="{bar_x:.1f}" y="52" width="{seg_w:.1f}" height="10" fill="{color}"/>')
+        color = "#475569" if name == "Other" else LANG_COLORS.get(name, "#94A3B8")
+        segments.append(f'<rect x="{bar_x:.1f}" y="50" width="{seg_w:.1f}" height="10" fill="{color}"/>')
         bar_x += seg_w
 
     rows_svg = []
@@ -238,7 +244,7 @@ def build_languages_svg(lang_totals: dict[str, int]) -> str:
         col = idx % 2
         row = idx // 2
         x = 26 + col * 274
-        y = 82 + row * 40
+        y = 75 + row * 37
         color = LANG_COLORS.get(name, "#94A3B8")
         fill_w = max(6.0, (pct / 100.0) * 258.0)
         delay = f"{idx * 0.12:.2f}s"
@@ -247,9 +253,18 @@ def build_languages_svg(lang_totals: dict[str, int]) -> str:
             f'<circle cx="6" cy="8" r="4" fill="{color}"/>'
             f'<text x="17" y="12" fill="#E2E8F0" font-size="12.5" font-weight="600">{esc(name)}</text>'
             f'<text x="258" y="12" text-anchor="end" fill="#94A3B8" font-family="\'Cascadia Code\', Consolas, monospace" font-size="11">{pct:.1f}%</text>'
-            f'<rect x="0" y="20" width="258" height="6" rx="3" fill="#182640"/>'
-            f'<rect class="lang-bar" style="animation-delay:{delay}" x="0" y="20" width="{fill_w:.1f}" height="6" rx="3" fill="{color}"/>'
+            f'<rect x="0" y="19" width="258" height="6" rx="3" fill="#182640"/>'
+            f'<rect class="lang-bar" style="animation-delay:{delay}" x="0" y="19" width="{fill_w:.1f}" height="6" rx="3" fill="{color}"/>'
             f"</g>"
+        )
+
+    other_caption = ""
+    if other_langs:
+        preview_names = ", ".join(name for name, _ in other_langs[:4])
+        other_caption = (
+            f'<text x="26" y="198" fill="#64748B" font-family="\'Cascadia Code\', Consolas, monospace" font-size="9.8">'
+            f'+ {len(other_langs)} other ({other_pct:.1f}%): {esc(preview_names)}'
+            f'</text>'
         )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="585" height="214" viewBox="0 0 585 214" fill="none" role="img" aria-labelledby="title desc">
@@ -262,7 +277,7 @@ def build_languages_svg(lang_totals: dict[str, int]) -> str:
     <linearGradient id="lg-accent" x1="0" y1="0" x2="585" y2="0" gradientUnits="userSpaceOnUse">
       <stop stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/>
     </linearGradient>
-    <clipPath id="stack-clip"><rect x="26" y="52" width="533" height="10" rx="5"/></clipPath>
+    <clipPath id="stack-clip"><rect x="26" y="50" width="533" height="10" rx="5"/></clipPath>
   </defs>
   <style>
     /* Keep bars full-width on frame 0 and shimmer gently for live feel. */
@@ -276,73 +291,142 @@ def build_languages_svg(lang_totals: dict[str, int]) -> str:
 
   <g font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif">
     <text x="26" y="34" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">LANGUAGE MIX (REPO BYTES)</text>
-    <text x="559" y="34" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">TOP 6 · LIVE API</text>
-    <rect x="26" y="52" width="533" height="10" rx="5" fill="#182640"/>
+    <text x="559" y="34" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">ALL REPOS · LIVE API</text>
+    <rect x="26" y="50" width="533" height="10" rx="5" fill="#182640"/>
     <g clip-path="url(#stack-clip)">{"".join(segments)}</g>
     {"".join(rows_svg)}
+    {other_caption}
   </g>
 </svg>
 """
 
 
+def compute_streaks(weeks: list[dict]) -> tuple[int, int, int, int, str]:
+    """Return (current_streak, longest_streak, active_days, peak_count, peak_date)."""
+    days = []
+    for week in weeks:
+        for day in week.get("contributionDays", []):
+            days.append((day.get("date", ""), int(day.get("contributionCount", 0))))
+    days.sort(key=lambda item: item[0])
+
+    active_days = sum(1 for _, c in days if c > 0)
+    longest = 0
+    running = 0
+    peak_count = 0
+    peak_date = "—"
+    for dt, count in days:
+        if count > peak_count:
+            peak_count = count
+            peak_date = dt
+        if count > 0:
+            running += 1
+            if running > longest:
+                longest = running
+        else:
+            running = 0
+
+    # Walk backwards; skip a trailing zero on the final day so today before committing
+    # doesn't erase an active streak ending yesterday.
+    idx = len(days) - 1
+    if idx >= 0 and days[idx][1] == 0:
+        idx -= 1
+    current = 0
+    while idx >= 0 and days[idx][1] > 0:
+        current += 1
+        idx -= 1
+
+    peak_label = short_date(peak_date) if peak_count > 0 else "—"
+    return current, longest, active_days, peak_count, peak_label
+
+
 def build_heatmap_svg(calendar: dict, updated: str) -> str:
     weeks = calendar.get("weeks", [])[-52:]
     total = int(calendar.get("totalContributions", 0))
+    current_streak, longest_streak, active_days, peak_count, peak_label = compute_streaks(weeks)
+
     cell = 15
     gap = 5
     start_x = 80
-    start_y = 66
+    start_y = 76
     cells = []
+    month_labels = []
+    prev_month = None
     for w_idx, week in enumerate(weeks):
-        for d_idx, day in enumerate(week.get("contributionDays", [])):
+        w_days = week.get("contributionDays", [])
+        if w_days and w_days[0].get("date"):
+            try:
+                m_dt = datetime.fromisoformat(w_days[0]["date"])
+                m_key = (m_dt.year, m_dt.month)
+                # Leave room between adjacent month labels at the left edge.
+                if m_key != prev_month and (w_idx == 0 or w_idx >= 2):
+                    mx = start_x + w_idx * (cell + gap)
+                    month_labels.append(f'<text x="{mx}" y="64">{m_dt.strftime("%b")}</text>')
+                    prev_month = m_key
+            except ValueError:
+                pass
+        for d_idx, day in enumerate(w_days):
             lvl = level_index(day.get("contributionLevel", "NONE"))
             fill = HEAT_COLORS[lvl]
             cx = start_x + w_idx * (cell + gap)
             cy = start_y + d_idx * (cell + gap)
-            # Add a subtle staggered shimmer wave across the year on active cells.
             cls = f' class="cell-wave" style="animation-delay:{(w_idx * 0.06):.2f}s"' if lvl > 0 else ""
             cells.append(f'<rect x="{cx}" y="{cy}" width="{cell}" height="{cell}" rx="3.5" fill="{fill}"{cls}/>')
 
-    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="244" viewBox="0 0 1200 244" fill="none" role="img" aria-labelledby="title desc">
+    return f"""<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="270" viewBox="0 0 1200 270" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Contribution Activity Heatmap</title>
-  <desc id="desc">{total} GitHub contributions across the last 52 weeks for {esc(USERNAME)}.</desc>
+  <desc id="desc">{total} GitHub contributions across the last 52 weeks for {esc(USERNAME)}. Active days: {active_days}, longest streak: {longest_streak} days, current streak: {current_streak} days.</desc>
   <defs>
-    <linearGradient id="hm-bg" x1="0" y1="0" x2="1200" y2="244" gradientUnits="userSpaceOnUse">
+    <linearGradient id="hm-bg" x1="0" y1="0" x2="1200" y2="270" gradientUnits="userSpaceOnUse">
       <stop stop-color="#0B1222"/><stop offset="1" stop-color="#0A1526"/>
     </linearGradient>
     <linearGradient id="hm-line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
       <stop stop-color="#2DD4BF"/><stop offset="0.5" stop-color="#38BDF8"/><stop offset="1" stop-color="#818CF8"/>
     </linearGradient>
+    <linearGradient id="scan-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#5EEAD4" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0"/>
+    </linearGradient>
   </defs>
   <style>
     .cell-wave {{ animation: shimmer 4.6s ease-in-out infinite; }}
-    .scan-bar {{ animation: scan 7s linear infinite; }}
-    @keyframes shimmer {{ 0%, 100% {{ opacity: 0.78; }} 50% {{ opacity: 1; }} }}
-    @keyframes scan {{ from {{ transform: translateX(-120px); opacity: 0; }} 15%, 85% {{ opacity: 0.35; }} to {{ transform: translateX(1100px); opacity: 0; }} }}
+    .scan-bar {{ animation: scan 7.5s linear infinite; }}
+    @keyframes shimmer {{ 0%, 100% {{ opacity: 0.8; }} 50% {{ opacity: 1; }} }}
+    @keyframes scan {{ from {{ transform: translateX(-80px); opacity: 0; }} 12%, 88% {{ opacity: 1; }} to {{ transform: translateX(1090px); opacity: 0; }} }}
     @media (prefers-reduced-motion: reduce) {{ .cell-wave, .scan-bar {{ animation: none !important; }} .scan-bar {{ opacity: 0; }} }}
   </style>
-  <rect width="1200" height="244" rx="18" fill="url(#hm-bg)"/>
-  <rect x="1" y="1" width="1198" height="242" rx="17" stroke="#1E2E4A" stroke-width="1.4"/>
+  <rect width="1200" height="270" rx="18" fill="url(#hm-bg)"/>
+  <rect x="1" y="1" width="1198" height="268" rx="17" stroke="#1E2E4A" stroke-width="1.4"/>
   <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="url(#hm-line)"/>
 
   <g font-family="'Segoe UI', Arial, sans-serif">
     <text x="32" y="36" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">CONTRIBUTION WAVE · 52 WEEKS</text>
     <text x="1168" y="36" text-anchor="end" fill="#E2E8F0" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="600">{total:,} contributions · updated {esc(updated)}</text>
     <g fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">
-      <text x="32" y="96">Mon</text>
-      <text x="32" y="136">Wed</text>
-      <text x="32" y="176">Fri</text>
+      {"".join(month_labels)}
+      <text x="32" y="106">Mon</text>
+      <text x="32" y="146">Wed</text>
+      <text x="32" y="186">Fri</text>
     </g>
     {"".join(cells)}
-    <rect class="scan-bar" x="80" y="62" width="46" height="148" rx="8" fill="#5EEAD4" fill-opacity="0.14"/>
-    <g transform="translate(996 218)" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#64748B">
-      <text x="0" y="11">Less</text>
-      <rect x="34" y="1" width="12" height="12" rx="3" fill="{HEAT_COLORS[0]}"/>
-      <rect x="50" y="1" width="12" height="12" rx="3" fill="{HEAT_COLORS[1]}"/>
-      <rect x="66" y="1" width="12" height="12" rx="3" fill="{HEAT_COLORS[2]}"/>
-      <rect x="82" y="1" width="12" height="12" rx="3" fill="{HEAT_COLORS[3]}"/>
-      <rect x="98" y="1" width="12" height="12" rx="3" fill="{HEAT_COLORS[4]}"/>
-      <text x="118" y="11">More</text>
+    <rect class="scan-bar" x="80" y="72" width="56" height="148" rx="8" fill="url(#scan-grad)"/>
+
+    <!-- Streak & peak metrics computed directly from GitHub calendar -->
+    <g transform="translate(80 232)" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5">
+      <text x="0" y="12" fill="#94A3B8">CURRENT STREAK <tspan fill="#5EEAD4" font-weight="700">{current_streak}d</tspan></text>
+      <text x="180" y="12" fill="#94A3B8">LONGEST <tspan fill="#7DD3FC" font-weight="700">{longest_streak}d</tspan></text>
+      <text x="315" y="12" fill="#94A3B8">ACTIVE DAYS <tspan fill="#C4B5FD" font-weight="700">{active_days}</tspan></text>
+      <text x="475" y="12" fill="#94A3B8">PEAK DAY <tspan fill="#FCD34D" font-weight="700">{peak_count} ({esc(peak_label)})</tspan></text>
+    </g>
+
+    <g transform="translate(996 232)" font-family="'Cascadia Code', Consolas, monospace" font-size="10" fill="#64748B">
+      <text x="0" y="12">Less</text>
+      <rect x="34" y="2" width="12" height="12" rx="3" fill="{HEAT_COLORS[0]}"/>
+      <rect x="50" y="2" width="12" height="12" rx="3" fill="{HEAT_COLORS[1]}"/>
+      <rect x="66" y="2" width="12" height="12" rx="3" fill="{HEAT_COLORS[2]}"/>
+      <rect x="82" y="2" width="12" height="12" rx="3" fill="{HEAT_COLORS[3]}"/>
+      <rect x="98" y="2" width="12" height="12" rx="3" fill="{HEAT_COLORS[4]}"/>
+      <text x="118" y="12">More</text>
     </g>
   </g>
 </svg>

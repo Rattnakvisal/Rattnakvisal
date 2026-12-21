@@ -1,7 +1,8 @@
 <!-- GitHub Profile README for @Rattnakvisal — self-hosted animated SVGs + verified project links -->
+<a id="top"></a>
 
 <p align="center">
-  <img src="assets/hero-banner.svg" width="100%" alt="Chun Rattnakvisal — Full-Stack and Mobile Developer based in Phnom Penh, Cambodia" />
+  <img src="assets/hero-banner.svg" width="100%" alt="Chun Rattnakvisal — Full-Stack and Mobile Engineer based in Phnom Penh, Cambodia" />
 </p>
 
 <p align="center">
@@ -13,7 +14,11 @@
   <a href="https://taskflow-ai-kh.vercel.app"><img src="assets/btn-workmind.svg" height="36" alt="Open WorkMind Live App" /></a>
   <a href="https://www.linkedin.com/in/chun-rattnakvisal-3a24a0361/"><img src="assets/btn-linkedin.svg" height="36" alt="Connect on LinkedIn" /></a>
   <a href="mailto:rattnakvisalchun@gmail.com"><img src="assets/btn-email.svg" height="36" alt="Send email to rattnakvisalchun@gmail.com" /></a>
-  <a href="https://github.com/Rattnakvisal?tab=repositories"><img src="assets/btn-repos.svg" height="36" alt="Browse all 11 GitHub repositories" /></a>
+  <a href="https://github.com/Rattnakvisal?tab=repositories"><img src="assets/btn-repos.svg" height="36" alt="Browse all GitHub repositories" /></a>
+</p>
+
+<p align="center">
+  <img src="assets/highlights-strip.svg" width="100%" alt="Core capabilities: Full-Stack Web with Laravel, ASP.NET Core, and React; Mobile and APIs with Flutter, Sanctum, and REST; AI and Payments with Gemini Copilot and Bakong KHQR; Delivery and Ops with Docker, Vercel, and GitHub Actions." />
 </p>
 
 <p align="center">
@@ -35,7 +40,7 @@ education:
   school: ACLEDA University of Business
   degree: Business Information Technology
 
-experience:
+previous_experience:
   role: Software Developer Intern (AUB)
   stack: [ASP.NET Core 9, C#, EF Core, SQL Server]
 
@@ -44,15 +49,15 @@ shipping:
   mobile: [Flutter, Dart, Sanctum API]
   data: [MySQL, SQL Server, PostgreSQL, SQLite]
 
-learning_next:
+exploring_next:
   - Java & Spring Boot
   - System Design & Clean Architecture
   - Automated Testing & CI/CD
 
-open_to: Junior developer roles, internships & collaboration
+open_to: Full-stack & mobile engineering roles & collaboration
 ```
 
-I focus on turning everyday workflows into clean, reliable software — connecting responsive web and mobile interfaces to structured APIs and relational databases.
+I turn real operational workflows into dependable software — connecting responsive web and mobile interfaces to structured APIs, authentication, payments, and relational databases.
 
 </td>
 <td width="42%" valign="middle" align="center">
@@ -60,6 +65,10 @@ I focus on turning everyday workflows into clean, reliable software — connecti
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="assets/now-building.svg" width="100%" alt="Currently shipping WorkMind web and Android sync, maintaining Purr's Coffee POS and Portfolio, and expanding skills in Java, Spring Boot, system design, automated testing, and CI/CD." />
+</p>
 
 <p align="center">
   <img src="assets/divider.svg" width="100%" alt="Section divider" />
@@ -116,6 +125,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** with a **
   <p><sub><strong>AUB Internship · ASP.NET Core 9</strong></sub></p>
   <p>Book cataloging, FIFO reservations, borrowing, returns, and fine tracking for Admin, Librarian, and Reader roles — with Identity email confirmation, reports, and optional Telegram notifications.</p>
   <p><code>C#</code> <code>ASP.NET Core 9</code> <code>EF Core</code> <code>SQL Server</code> <code>Bootstrap 5</code></p>
+  <p><a href="https://github.com/Rattnakvisal/Library-Management-system"><strong>View Source →</strong></a></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/Rattnakvisal/school-management-system">
@@ -125,6 +135,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** with a **
   <p><sub><strong>Education Platform · Laravel 12</strong></sub></p>
   <p>Public site plus role-based workspaces for admins, staff, teachers, and students: classes, attendance, grades, payments, PDF/Excel exports, Google OAuth, and Telegram OTP.</p>
   <p><code>Laravel 12</code> <code>MySQL 8</code> <code>Tailwind 4</code> <code>Vite 7</code> <code>Docker</code></p>
+  <p><a href="https://github.com/Rattnakvisal/school-management-system"><strong>View Source →</strong></a></p>
 </td>
 </tr>
 <tr>
@@ -136,6 +147,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** with a **
   <p><sub><strong>Retail POS · Laravel 12</strong></sub></p>
   <p>Cashier checkout with drink options, discounts, daily attendance check-in, and CSV/print-PDF reports. Supports USD/KHR cash and KHQR flow (manual confirmation without Bakong credentials, automated verification when configured).</p>
   <p><code>Laravel 12</code> <code>MySQL</code> <code>Tailwind CSS</code> <code>SweetAlert2</code> <code>Docker</code></p>
+  <p><a href="https://github.com/Rattnakvisal/Coffee-System"><strong>View Source →</strong></a></p>
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/Rattnakvisal/MyBrand_Ecommerce">
@@ -145,6 +157,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** with a **
   <p><sub><strong>Online Storefront · PHP / PDO</strong></sub></p>
   <p>Lightweight shoe store demo connecting product browsing, cart, checkout, order workflow, admin dashboard, and basic payment analytics over PHP/PDO and MySQL.</p>
   <p><code>PHP 8</code> <code>PDO</code> <code>MySQL</code> <code>JavaScript</code> <code>Tailwind CSS</code></p>
+  <p><a href="https://github.com/Rattnakvisal/MyBrand_Ecommerce"><strong>View Source →</strong></a></p>
 </td>
 </tr>
 </table>
@@ -221,7 +234,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** with a **
 </p>
 
 <p align="center">
-  <img src="assets/generated/activity-pulse.svg" width="100%" alt="Recent repository activity and contribution pulse for Rattnakvisal" />
+  <img src="assets/generated/activity-pulse.svg" width="100%" alt="52-week contribution heatmap with streaks and peak activity for Rattnakvisal" />
 </p>
 
 <p align="center">
@@ -234,9 +247,13 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** with a **
   <a href="https://www.linkedin.com/in/chun-rattnakvisal-3a24a0361/"><img src="assets/btn-linkedin.svg" height="36" alt="Connect on LinkedIn" /></a>
   <a href="mailto:rattnakvisalchun@gmail.com"><img src="assets/btn-email.svg" height="36" alt="Email rattnakvisalchun@gmail.com" /></a>
   <a href="https://portfolio-gvmm.onrender.com/"><img src="assets/btn-portfolio.svg" height="36" alt="Visit my portfolio" /></a>
-  <a href="https://github.com/Rattnakvisal?tab=repositories"><img src="assets/btn-repos.svg" height="36" alt="Browse my repositories" /></a>
+  <a href="https://github.com/Rattnakvisal?tab=repositories"><img src="assets/btn-repos.svg" height="36" alt="Browse all GitHub repositories" /></a>
 </p>
 
 <p align="center">
-  <img src="assets/footer-animated.svg" width="100%" alt="Build with care. Keep improving. Open to meaningful work and collaboration." />
+  <img src="assets/footer-animated.svg" width="100%" alt="Build with care. Keep improving. Open to full-stack and mobile engineering roles and meaningful collaboration." />
+</p>
+
+<p align="center">
+  <sub><a href="#top">↑ Back to top</a></sub>
 </p>

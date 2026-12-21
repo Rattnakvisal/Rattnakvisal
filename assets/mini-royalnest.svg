@@ -42,5 +42,6 @@
     <text x="20" y="116" fill="#94A3B8" font-size="12">menu &amp; admin dashboard.</text>
     <rect x="20" y="138" width="168" height="26" rx="7" fill="#251D3D" stroke="#53325F"/>
     <text x="104" y="155" text-anchor="middle" fill="#F9A8D4" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600">PHP · CSS · JavaScript</text>
+    <text x="358" y="164" text-anchor="end" fill="#F472B6" font-family="'Cascadia Code', Consolas, monospace" font-size="12" font-weight="700">↗</text>
   </g>
 </svg>

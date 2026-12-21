@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="92" viewBox="0 0 1200 92" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Core Engineering Capabilities</title>
+  <desc id="desc">Four engineering pillars: Full-Stack Web, Mobile and APIs, AI and Payments, and Delivery and Ops.</desc>
+  <defs>
+    <linearGradient id="hs-bg" x1="0" y1="0" x2="1200" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1324"/>
+      <stop offset="0.5" stop-color="#0F1B31"/>
+      <stop offset="1" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="hs-top" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF" stop-opacity="0.2"/>
+      <stop offset="0.33" stop-color="#38BDF8" stop-opacity="0.9"/>
+      <stop offset="0.66" stop-color="#818CF8" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#F59E0B" stop-opacity="0.3"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pillar { animation: edgeBeat 5.2s ease-in-out infinite; }
+    .p2 { animation-delay: -1.3s; }
+    .p3 { animation-delay: -2.6s; }
+    .p4 { animation-delay: -3.9s; }
+    @keyframes edgeBeat { 0%, 100% { stroke-opacity: 0.45; } 50% { stroke-opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .pillar { animation: none; stroke-opacity: 0.7; } }
+  </style>
+
+  <rect width="1200" height="92" rx="16" fill="url(#hs-bg)"/>
+  <rect x="1" y="1" width="1198" height="90" rx="15" stroke="#1E2E4A" stroke-width="1.4"/>
+  <rect x="20" y="0" width="1160" height="2" rx="1" fill="url(#hs-top)"/>
+
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <!-- Pillar 1 -->
+    <g transform="translate(16 14)">
+      <rect class="pillar" width="278" height="64" rx="12" fill="#101B30" stroke="#2DD4BF" stroke-width="1.2"/>
+      <rect x="14" y="16" width="5" height="32" rx="2.5" fill="#2DD4BF"/>
+      <text x="30" y="29" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">FULL-STACK WEB</text>
+      <text x="30" y="49" fill="#E2E8F0" font-size="13" font-weight="600">Laravel · ASP.NET Core · React</text>
+    </g>
+
+    <!-- Pillar 2 -->
+    <g transform="translate(312 14)">
+      <rect class="pillar p2" width="278" height="64" rx="12" fill="#101B30" stroke="#38BDF8" stroke-width="1.2"/>
+      <rect x="14" y="16" width="5" height="32" rx="2.5" fill="#38BDF8"/>
+      <text x="30" y="29" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">MOBILE &amp; APIs</text>
+      <text x="30" y="49" fill="#E2E8F0" font-size="13" font-weight="600">Flutter · Sanctum · REST</text>
+    </g>
+
+    <!-- Pillar 3 -->
+    <g transform="translate(608 14)">
+      <rect class="pillar p3" width="278" height="64" rx="12" fill="#101B30" stroke="#818CF8" stroke-width="1.2"/>
+      <rect x="14" y="16" width="5" height="32" rx="2.5" fill="#818CF8"/>
+      <text x="30" y="29" fill="#C4B5FD" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">AI &amp; PAYMENTS</text>
+      <text x="30" y="49" fill="#E2E8F0" font-size="13" font-weight="600">Gemini Copilot · Bakong KHQR</text>
+    </g>
+
+    <!-- Pillar 4 -->
+    <g transform="translate(904 14)">
+      <rect class="pillar p4" width="280" height="64" rx="12" fill="#101B30" stroke="#F59E0B" stroke-width="1.2"/>
+      <rect x="14" y="16" width="5" height="32" rx="2.5" fill="#F59E0B"/>
+      <text x="30" y="29" fill="#FCD34D" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.1">DELIVERY &amp; OPS</text>
+      <text x="30" y="49" fill="#E2E8F0" font-size="13" font-weight="600">Docker · Vercel · GitHub Actions</text>
+    </g>
+  </g>
+</svg>

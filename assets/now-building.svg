@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="132" viewBox="0 0 1200 132" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Currently Shipping and Exploring</title>
+  <desc id="desc">Active development focus across WorkMind, Purr's Coffee POS, Portfolio, and deeper architecture learning in Java, Spring Boot, system design, and automated testing.</desc>
+  <defs>
+    <linearGradient id="nb-bg" x1="0" y1="0" x2="1200" y2="132" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1222"/>
+      <stop offset="0.55" stop-color="#0D192E"/>
+      <stop offset="1" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="nb-line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .radar-sweep { transform-origin: 68px 66px; animation: spin 4.5s linear infinite; }
+    .radar-ring { transform-origin: 68px 66px; animation: ping 2.8s ease-out infinite; }
+    .beam { stroke-dasharray: 28 320; animation: glide 4s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes ping { 0% { transform: scale(0.7); opacity: 0.75; } 100% { transform: scale(1.45); opacity: 0; } }
+    @keyframes glide { to { stroke-dashoffset: -348; } }
+    @media (prefers-reduced-motion: reduce) { .radar-sweep, .radar-ring, .beam { animation: none !important; } }
+  </style>
+
+  <rect width="1200" height="132" rx="18" fill="url(#nb-bg)"/>
+  <rect x="1" y="1" width="1198" height="130" rx="17" stroke="#1E2E4A" stroke-width="1.4"/>
+  <rect x="0" y="0" width="1200" height="3" rx="1.5" fill="url(#nb-line)"/>
+
+  <!-- Animated radar pulse icon on left -->
+  <circle cx="68" cy="66" r="32" stroke="#1E3A5F" stroke-width="1.2"/>
+  <circle cx="68" cy="66" r="21" stroke="#1E4D57" stroke-width="1.1"/>
+  <circle class="radar-ring" cx="68" cy="66" r="26" stroke="#2DD4BF" stroke-width="1.4"/>
+  <g class="radar-sweep">
+    <line x1="68" y1="66" x2="68" y2="34" stroke="#5EEAD4" stroke-width="2" stroke-linecap="round"/>
+    <circle cx="68" cy="36" r="3" fill="#5EEAD4"/>
+  </g>
+  <circle cx="68" cy="66" r="4.5" fill="#4ADE80"/>
+
+  <!-- Content columns -->
+  <g font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif">
+    <text x="128" y="34" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">NOW SHIPPING</text>
+    <text x="128" y="59" fill="#F8FAFC" font-size="15.5" font-weight="700">WorkMind · Web &amp; Android</text>
+    <text x="128" y="80" fill="#94A3B8" font-size="12.5">Refining Laravel 13 + Flutter sync, Nova AI</text>
+    <text x="128" y="98" fill="#94A3B8" font-size="12.5">copilot UX, and bilingual EN / KH workflows.</text>
+
+    <!-- Divider with animated signal -->
+    <line x1="482" y1="26" x2="482" y2="106" stroke="#1E2E4A" stroke-width="1.5"/>
+    <line class="beam" x1="482" y1="26" x2="482" y2="106" stroke="#38BDF8" stroke-width="2.5"/>
+
+    <text x="514" y="34" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">RECENT UPDATES</text>
+    <g transform="translate(514 48)" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5">
+      <circle cx="6" cy="7" r="3.5" fill="#38BDF8"/>
+      <text x="18" y="11" fill="#E2E8F0">Task-Manager</text>
+      <text x="180" y="11" fill="#64748B">Vercel + Android</text>
+
+      <circle cx="6" cy="29" r="3.5" fill="#F59E0B"/>
+      <text x="18" y="33" fill="#E2E8F0">Coffee-System</text>
+      <text x="180" y="33" fill="#64748B">POS + KHQR</text>
+
+      <circle cx="6" cy="51" r="3.5" fill="#A78BFA"/>
+      <text x="18" y="55" fill="#E2E8F0">Portfolio</text>
+      <text x="180" y="55" fill="#64748B">Render Showcase</text>
+    </g>
+
+    <line x1="846" y1="26" x2="846" y2="106" stroke="#1E2E4A" stroke-width="1.5"/>
+    <line class="beam" x1="846" y1="26" x2="846" y2="106" stroke="#818CF8" stroke-width="2.5"/>
+
+    <text x="876" y="34" fill="#C4B5FD" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.4">LEVELING UP NEXT</text>
+    <g transform="translate(876 48)" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="600">
+      <rect x="0" y="0" width="146" height="24" rx="6" fill="#182742" stroke="#284066"/>
+      <text x="73" y="16" text-anchor="middle" fill="#86EFAC">Java &amp; Spring Boot</text>
+      <rect x="154" y="0" width="136" height="24" rx="6" fill="#182742" stroke="#284066"/>
+      <text x="222" y="16" text-anchor="middle" fill="#7DD3FC">System Design</text>
+      <rect x="0" y="31" width="160" height="24" rx="6" fill="#182742" stroke="#284066"/>
+      <text x="80" y="47" text-anchor="middle" fill="#C4B5FD">Automated Testing</text>
+      <rect x="168" y="31" width="122" height="24" rx="6" fill="#182742" stroke="#284066"/>
+      <text x="229" y="47" text-anchor="middle" fill="#FCD34D">CI/CD Quality</text>
+    </g>
+  </g>
+</svg>
