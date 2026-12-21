@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="62" viewBox="0 0 1200 62" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Animated developer focus ribbon</title>
+  <desc id="desc">Rotating phrases highlighting full-stack web apps, Flutter mobile apps, connected APIs and AI, and continuous learning.</desc>
+  <defs>
+    <linearGradient id="strip-bg" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1324"/>
+      <stop offset="0.5" stop-color="#0F1B30"/>
+      <stop offset="1" stop-color="#0B1324"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <clipPath id="reveal">
+      <rect class="mask" x="62" y="0" width="1080" height="62"/>
+    </clipPath>
+  </defs>
+  <style>
+    .mask { animation: typing 16s steps(56, end) infinite; }
+    .line { opacity: 0; animation: cycle 16s step-end infinite; }
+    .l1 { opacity: 1; animation-delay: 0s; }
+    .l2 { animation-delay: -12s; }
+    .l3 { animation-delay: -8s; }
+    .l4 { animation-delay: -4s; }
+    .caret { animation: blink 0.9s step-end infinite; }
+    .glow-bar { stroke-dasharray: 180 2250; animation: runEdge 7s linear infinite; }
+
+    /* Start each phrase fully visible so frame-0 and static renderers never clip mid-word. */
+    @keyframes typing {
+      0%, 19% { width: 1080px; }
+      22%, 25% { width: 0; }
+      31%, 44% { width: 1080px; }
+      47%, 50% { width: 0; }
+      56%, 69% { width: 1080px; }
+      72%, 75% { width: 0; }
+      81%, 94% { width: 1080px; }
+      97%, 100% { width: 0; }
+    }
+    @keyframes cycle {
+      0%, 24.99% { opacity: 1; }
+      25%, 100% { opacity: 0; }
+    }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0.15; } }
+    @keyframes runEdge { to { stroke-dashoffset: -2430; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .mask, .line, .caret, .glow-bar { animation: none !important; }
+      .mask { width: 1080px; }
+      .l1 { opacity: 1; }
+      .l2, .l3, .l4 { opacity: 0; }
+    }
+  </style>
+  <rect x="1" y="1" width="1198" height="60" rx="14" fill="url(#strip-bg)" stroke="#1E2E4A"/>
+  <rect class="glow-bar" x="1" y="1" width="1198" height="60" rx="14" stroke="url(#edge)" stroke-width="1.6"/>
+  <circle cx="28" cy="31" r="4" fill="#2DD4BF"/>
+  <text class="caret" x="42" y="38" font-family="'Cascadia Code', Consolas, monospace" font-size="20" font-weight="700" fill="#2DD4BF">&gt;_</text>
+  <g clip-path="url(#reveal)" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="18.5" font-weight="500" fill="#E2E8F0">
+    <text class="line l1" x="74" y="38">Building full-stack web apps with <tspan fill="#5EEAD4">Laravel</tspan> &amp; <tspan fill="#7DD3FC">ASP.NET Core</tspan>.</text>
+    <text class="line l2" x="74" y="38">Shipping cross-platform mobile apps with <tspan fill="#38BDF8">Flutter</tspan> &amp; <tspan fill="#7DD3FC">Dart</tspan>.</text>
+    <text class="line l3" x="74" y="38">Connecting UIs, <tspan fill="#C4B5FD">Sanctum APIs</tspan>, <tspan fill="#5EEAD4">Gemini AI</tspan> &amp; SQL databases.</text>
+    <text class="line l4" x="74" y="38">Growing with <tspan fill="#86EFAC">Java &amp; Spring Boot</tspan>, System Design &amp; CI/CD.</text>
+  </g>
+</svg>

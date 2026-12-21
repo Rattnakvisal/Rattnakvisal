@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="190" viewBox="0 0 380 190" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Developer Portfolio — React and Vite</title>
+  <defs>
+    <linearGradient id="mp-bg" x1="0" y1="0" x2="380" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0D192E"/><stop offset="1" stop-color="#091224"/>
+    </linearGradient>
+    <radialGradient id="mp-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(300 45) scale(140 100)">
+      <stop stop-color="#38BDF8" stop-opacity="0.28"/><stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .orbit { transform-origin: 310px 92px; animation: spin 16s linear infinite; }
+    .dot { transform-box: fill-box; transform-origin: center; animation: beat 2.4s ease-in-out infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes beat { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+    @media (prefers-reduced-motion: reduce) { .orbit, .dot { animation: none; } }
+  </style>
+  <rect width="380" height="190" rx="14" fill="url(#mp-bg)"/>
+  <ellipse cx="300" cy="45" rx="140" ry="100" fill="url(#mp-glow)"/>
+  <rect x="1" y="1" width="378" height="188" rx="13" stroke="#223A5E" stroke-width="1.4"/>
+  <!-- Orbiting tech graphic -->
+  <circle cx="310" cy="92" r="46" stroke="#38BDF8" stroke-opacity="0.22" stroke-dasharray="4 5"/>
+  <circle cx="310" cy="92" r="28" stroke="#2DD4BF" stroke-opacity="0.32"/>
+  <g class="orbit">
+    <circle cx="310" cy="46" r="4.5" fill="#38BDF8"/>
+    <circle cx="356" cy="92" r="3.5" fill="#2DD4BF"/>
+    <circle cx="264" cy="92" r="3.5" fill="#818CF8"/>
+  </g>
+  <circle cx="310" cy="92" r="10" fill="#132D4A" stroke="#38BDF8" stroke-width="2"/>
+  <text x="310" y="96" text-anchor="middle" fill="#E0F2FE" font-family="'Cascadia Code', Consolas, monospace" font-size="9" font-weight="700">&lt;/&gt;</text>
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="20" y="20" width="60" height="20" rx="10" fill="#10302A" stroke="#2DD4BF"/>
+    <circle class="dot" cx="32" cy="30" r="3" fill="#4ADE80"/>
+    <text x="41" y="34" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="700">LIVE</text>
+    <text x="20" y="76" fill="#F8FAFC" font-size="20" font-weight="700">Personal Portfolio</text>
+    <text x="20" y="99" fill="#94A3B8" font-size="12">Interactive showcase with</text>
+    <text x="20" y="116" fill="#94A3B8" font-size="12">case studies &amp; CV preview.</text>
+    <rect x="20" y="138" width="166" height="26" rx="7" fill="#142642" stroke="#28466E"/>
+    <text x="103" y="155" text-anchor="middle" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600">React · Vite · Tailwind</text>
+  </g>
+</svg>

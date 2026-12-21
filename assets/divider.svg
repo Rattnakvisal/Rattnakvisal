@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="20" viewBox="0 0 1200 20" fill="none" role="presentation" aria-hidden="true">
+  <defs>
+    <linearGradient id="rail" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="0.3" stop-color="#2DD4BF" stop-opacity="0.7"/>
+      <stop offset="0.5" stop-color="#38BDF8" stop-opacity="0.95"/>
+      <stop offset="0.7" stop-color="#818CF8" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse-grad" x1="0" y1="0" x2="160" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#F8FAFC" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .streak { animation: slide 4.8s linear infinite; }
+    .diamond { transform-origin: 600px 10px; animation: beat 3.2s ease-in-out infinite; }
+    @keyframes slide { from { transform: translateX(-200px); } to { transform: translateX(1240px); } }
+    @keyframes beat { 0%, 100% { transform: scale(1) rotate(45deg); opacity: 0.9; } 50% { transform: scale(1.25) rotate(45deg); opacity: 1; } }
+    @media (prefers-reduced-motion: reduce) { .streak, .diamond { animation: none; } }
+  </style>
+  <line x1="0" y1="10" x2="1200" y2="10" stroke="url(#rail)" stroke-width="1.5"/>
+  <rect class="streak" x="0" y="9" width="160" height="2" rx="1" fill="url(#pulse-grad)"/>
+  <rect class="diamond" x="596" y="6" width="8" height="8" rx="1.5" fill="#0B1222" stroke="#5EEAD4" stroke-width="1.5"/>
+</svg>

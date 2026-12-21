@@ -1,0 +1,186 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="410" viewBox="0 0 1200 410" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Connected Project Ecosystem Map</title>
+  <desc id="desc">Animated architecture map connecting Chun Rattnakvisal's GitHub profile to WorkMind Web and Android, Library Management, Schooli, Purr's Coffee POS, MyBrand E-Commerce, Portfolio, Atlas Country Explorer, and RoyalNest Hotel and Restaurant.</desc>
+  <defs>
+    <linearGradient id="eco-bg" x1="0" y1="0" x2="1200" y2="410" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1222"/>
+      <stop offset="0.5" stop-color="#0C172B"/>
+      <stop offset="1" stop-color="#08101E"/>
+    </linearGradient>
+    <radialGradient id="hub-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(600 205) scale(190 130)">
+      <stop stop-color="#2DD4BF" stop-opacity="0.22"/>
+      <stop offset="0.6" stop-color="#38BDF8" stop-opacity="0.08"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="hub-stroke" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+    <pattern id="eco-dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#334155" fill-opacity="0.45"/>
+    </pattern>
+  </defs>
+  <style>
+    .pkt { stroke-dasharray: 18 420; animation: flow 4.2s linear infinite; }
+    .pkt-rev { stroke-dasharray: 18 420; animation: flowRev 4.6s linear infinite; }
+    .d1 { animation-delay: -0.6s; }
+    .d2 { animation-delay: -1.4s; }
+    .d3 { animation-delay: -2.2s; }
+    .d4 { animation-delay: -3.1s; }
+    .d5 { animation-delay: -3.8s; }
+    .hub-ring { transform-origin: 600px 205px; animation: hubPulse 3.6s ease-in-out infinite; }
+    .hub-ring-2 { transform-origin: 600px 205px; animation: hubPulse 3.6s -1.8s ease-in-out infinite; }
+    .live-dot { transform-box: fill-box; transform-origin: center; animation: liveBeat 2s ease-in-out infinite; }
+    .node-card { animation: cardGlow 5.5s ease-in-out infinite; }
+    .nc-2 { animation-delay: -1.8s; }
+    .nc-3 { animation-delay: -3.6s; }
+
+    @keyframes flow { to { stroke-dashoffset: -438; } }
+    @keyframes flowRev { to { stroke-dashoffset: 438; } }
+    @keyframes hubPulse { 0%, 100% { opacity: 0.25; transform: scale(1); } 50% { opacity: 0.65; transform: scale(1.07); } }
+    @keyframes liveBeat { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.8); } }
+    @keyframes cardGlow { 0%, 100% { stroke-opacity: 0.55; } 50% { stroke-opacity: 1; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .pkt, .pkt-rev, .hub-ring, .hub-ring-2, .live-dot, .node-card { animation: none !important; }
+    }
+  </style>
+
+  <rect width="1200" height="410" rx="20" fill="url(#eco-bg)"/>
+  <rect width="1200" height="410" rx="20" fill="url(#eco-dots)"/>
+  <ellipse cx="600" cy="205" rx="190" ry="130" fill="url(#hub-glow)"/>
+  <rect x="1" y="1" width="1198" height="408" rx="19" stroke="#1E2E4A" stroke-width="1.5"/>
+
+  <!-- Section header inside diagram -->
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+    <text x="34" y="38" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.6">PROJECT ECOSYSTEM · LIVE ARCHITECTURE MAP</text>
+    <text x="1166" y="38" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="11">8 FEATURED · 11 PUBLIC REPOS</text>
+  </g>
+  <line x1="34" y1="52" x2="1166" y2="52" stroke="#1E2E4A"/>
+
+  <!-- Base connector wires -->
+  <g stroke="#223552" stroke-width="1.8" fill="none">
+    <!-- Left column -> Hub -->
+    <path d="M326 112 C420 112, 430 185, 502 195"/>
+    <path d="M326 205 H502"/>
+    <path d="M326 298 C420 298, 430 225, 502 215"/>
+    <!-- Hub -> Right column -->
+    <path d="M698 195 C770 185, 780 112, 874 112"/>
+    <path d="M698 205 H874"/>
+    <path d="M698 215 C770 225, 780 298, 874 298"/>
+    <!-- Vertical top & bottom live satellites -->
+    <path d="M600 144 V112"/>
+    <path d="M600 266 V300"/>
+  </g>
+
+  <!-- Animated traveling data packets -->
+  <g stroke-width="2.6" stroke-linecap="round" fill="none">
+    <path class="pkt" stroke="#A78BFA" d="M326 112 C420 112, 430 185, 502 195"/>
+    <path class="pkt d1" stroke="#38BDF8" d="M326 205 H502"/>
+    <path class="pkt d2" stroke="#2DD4BF" d="M326 298 C420 298, 430 225, 502 215"/>
+
+    <path class="pkt-rev d3" stroke="#F59E0B" d="M698 195 C770 185, 780 112, 874 112"/>
+    <path class="pkt-rev d4" stroke="#38BDF8" d="M698 205 H874"/>
+    <path class="pkt-rev d5" stroke="#F472B6" d="M698 215 C770 225, 780 298, 874 298"/>
+  </g>
+
+  <!-- Central Hub -->
+  <circle class="hub-ring" cx="600" cy="205" r="88" stroke="#2DD4BF" stroke-width="1" stroke-dasharray="5 6"/>
+  <circle class="hub-ring-2" cx="600" cy="205" r="106" stroke="#818CF8" stroke-width="1" stroke-dasharray="3 8"/>
+  <rect x="502" y="144" width="196" height="122" rx="18" fill="#101D33" stroke="url(#hub-stroke)" stroke-width="2"/>
+  <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif" text-anchor="middle">
+    <circle class="live-dot" cx="556" cy="172" r="4" fill="#2DD4BF"/>
+    <text x="608" y="176" fill="#99F6E4" font-family="'Cascadia Code', Consolas, monospace" font-size="11" font-weight="600">GITHUB HUB</text>
+    <text x="600" y="205" fill="#F8FAFC" font-size="18" font-weight="700">@Rattnakvisal</text>
+    <text x="600" y="227" fill="#94A3B8" font-size="12">Web · API · Mobile · SQL</text>
+    <rect x="536" y="238" width="128" height="18" rx="9" fill="#0B2430" stroke="#1E4D57"/>
+    <text x="600" y="250.5" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="600">FULL-STACK CORE</text>
+  </g>
+
+  <!-- Top Mini Satellite: Live Web Apps -->
+  <rect x="498" y="69" width="204" height="43" rx="11" fill="#0F262B" stroke="#2DD4BF" stroke-width="1.2"/>
+  <g font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <circle class="live-dot" cx="520" cy="90.5" r="3.5" fill="#4ADE80"/>
+    <text x="607" y="88" fill="#ECFDF5" font-size="11.5" font-weight="700">Live Deployments</text>
+    <text x="600" y="103" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5">Vercel · Render (HTTP 200)</text>
+  </g>
+
+  <!-- Bottom Mini Satellite: Archive Repos -->
+  <rect x="498" y="300" width="204" height="43" rx="11" fill="#131F36" stroke="#334155" stroke-width="1.2"/>
+  <g font-family="'Segoe UI', Arial, sans-serif" text-anchor="middle">
+    <text x="600" y="319" fill="#E2E8F0" font-size="11.5" font-weight="600">Earlier PHP Builds</text>
+    <text x="600" y="334" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5">E-commers · Restaurant</text>
+  </g>
+
+  <!-- Left Column: Flagship & Core Systems -->
+  <!-- 1. WorkMind -->
+  <rect class="node-card" x="34" y="76" width="292" height="72" rx="14" fill="#121A33" stroke="#818CF8" stroke-width="1.4"/>
+  <rect x="48" y="92" width="6" height="40" rx="3" fill="#818CF8"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="66" y="102" fill="#F8FAFC" font-size="14.5" font-weight="700">WorkMind · Task Manager</text>
+    <rect x="266" y="89" width="46" height="17" rx="8.5" fill="#123029" stroke="#2DD4BF"/>
+    <text x="289" y="100.5" text-anchor="middle" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="8.8" font-weight="700">LIVE</text>
+    <text x="66" y="121" fill="#94A3B8" font-size="11.5">Laravel 13 + Flutter Android + Sanctum</text>
+    <text x="66" y="137" fill="#C4B5FD" font-family="'Cascadia Code', Consolas, monospace" font-size="10">Gemini Nova AI · EN/KH · Vercel</text>
+  </g>
+
+  <!-- 2. Library Management -->
+  <rect class="node-card nc-2" x="34" y="169" width="292" height="72" rx="14" fill="#101D33" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="48" y="185" width="6" height="40" rx="3" fill="#38BDF8"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="66" y="195" fill="#F8FAFC" font-size="14.5" font-weight="700">Library Management</text>
+    <text x="66" y="214" fill="#94A3B8" font-size="11.5">AUB Internship · ASP.NET Core 9 MVC</text>
+    <text x="66" y="230" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="10">C# · EF Core · SQL Server · Identity</text>
+  </g>
+
+  <!-- 3. School Management -->
+  <rect class="node-card nc-3" x="34" y="262" width="292" height="72" rx="14" fill="#0F1F30" stroke="#2DD4BF" stroke-width="1.4"/>
+  <rect x="48" y="278" width="6" height="40" rx="3" fill="#2DD4BF"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="66" y="288" fill="#F8FAFC" font-size="14.5" font-weight="700">Schooli · School Platform</text>
+    <text x="66" y="307" fill="#94A3B8" font-size="11.5">Roles, grades, attendance &amp; payments</text>
+    <text x="66" y="323" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="10">Laravel 12 · OAuth · Telegram OTP</text>
+  </g>
+
+  <!-- Right Column: Retail, Frontend & Hospitality -->
+  <!-- 4. Coffee POS -->
+  <rect class="node-card nc-2" x="874" y="76" width="292" height="72" rx="14" fill="#1D1A26" stroke="#F59E0B" stroke-width="1.4"/>
+  <rect x="888" y="92" width="6" height="40" rx="3" fill="#F59E0B"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="906" y="102" fill="#F8FAFC" font-size="14.5" font-weight="700">Purr's Coffee POS</text>
+    <text x="906" y="121" fill="#94A3B8" font-size="11.5">Cashier checkout, reports &amp; attendance</text>
+    <text x="906" y="137" fill="#FCD34D" font-family="'Cascadia Code', Consolas, monospace" font-size="10">Laravel 12 · MySQL · USD/KHR · KHQR</text>
+  </g>
+
+  <!-- 5. Portfolio + Country Explorer -->
+  <rect class="node-card nc-3" x="874" y="169" width="292" height="72" rx="14" fill="#101D33" stroke="#38BDF8" stroke-width="1.4"/>
+  <rect x="888" y="185" width="6" height="40" rx="3" fill="#38BDF8"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="906" y="195" fill="#F8FAFC" font-size="14.5" font-weight="700">Portfolio &amp; Atlas Explorer</text>
+    <rect x="1106" y="182" width="46" height="17" rx="8.5" fill="#123029" stroke="#2DD4BF"/>
+    <text x="1129" y="193.5" text-anchor="middle" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="8.8" font-weight="700">LIVE</text>
+    <text x="906" y="214" fill="#94A3B8" font-size="11.5">Interactive showcase &amp; country UI</text>
+    <text x="906" y="230" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="10">React · Vite · Tailwind 4 · Motion</text>
+  </g>
+
+  <!-- 6. MyBrand & RoyalNest -->
+  <rect class="node-card" x="874" y="262" width="292" height="72" rx="14" fill="#1B1930" stroke="#F472B6" stroke-width="1.4"/>
+  <rect x="888" y="278" width="6" height="40" rx="3" fill="#F472B6"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <text x="906" y="288" fill="#F8FAFC" font-size="14.5" font-weight="700">MyBrand &amp; RoyalNest</text>
+    <text x="906" y="307" fill="#94A3B8" font-size="11.5">Shoes storefront &amp; hotel portal</text>
+    <text x="906" y="323" fill="#F9A8D4" font-family="'Cascadia Code', Consolas, monospace" font-size="10">PHP / PDO · MySQL · Admin Analytics</text>
+  </g>
+
+  <!-- Legend bar -->
+  <line x1="34" y1="362" x2="1166" y2="362" stroke="#1E2E4A"/>
+  <g font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" fill="#94A3B8">
+    <circle cx="44" cy="384" r="4" fill="#818CF8"/><text x="55" y="388">Web + Mobile + AI</text>
+    <circle cx="220" cy="384" r="4" fill="#38BDF8"/><text x="231" y="388">ASP.NET / React</text>
+    <circle cx="385" cy="384" r="4" fill="#2DD4BF"/><text x="396" y="388">Laravel Platform</text>
+    <circle cx="555" cy="384" r="4" fill="#F59E0B"/><text x="566" y="388">Retail POS</text>
+    <circle cx="685" cy="384" r="4" fill="#F472B6"/><text x="696" y="388">Commerce &amp; Hospitality</text>
+    <text x="1166" y="388" text-anchor="end" fill="#64748B">Use quick links below to open repos &amp; live apps</text>
+  </g>
+</svg>

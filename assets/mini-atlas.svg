@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="380" height="190" viewBox="0 0 380 190" fill="none" role="img" aria-labelledby="title">
+  <title id="title">Atlas Country Explorer — React and Motion</title>
+  <defs>
+    <linearGradient id="ma-bg" x1="0" y1="0" x2="380" y2="190" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0C1B2A"/><stop offset="1" stop-color="#081320"/>
+    </linearGradient>
+    <radialGradient id="ma-glow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(310 92) scale(110 100)">
+      <stop stop-color="#2DD4BF" stop-opacity="0.26"/><stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <style>
+    .meridian { stroke-dasharray: 8 6; animation: spinGlobe 9s linear infinite; }
+    .pin { transform-box: fill-box; transform-origin: center; animation: ping 2.6s ease-in-out infinite; }
+    @keyframes spinGlobe { to { stroke-dashoffset: -56; } }
+    @keyframes ping { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.4); opacity: 0.6; } }
+    @media (prefers-reduced-motion: reduce) { .meridian, .pin { animation: none; } }
+  </style>
+  <rect width="380" height="190" rx="14" fill="url(#ma-bg)"/>
+  <ellipse cx="310" cy="92" rx="110" ry="100" fill="url(#ma-glow)"/>
+  <rect x="1" y="1" width="378" height="188" rx="13" stroke="#1E424D" stroke-width="1.4"/>
+  <!-- Stylized vector globe -->
+  <g stroke="#2DD4BF" fill="none">
+    <circle cx="310" cy="92" r="44" stroke-opacity="0.7" stroke-width="1.6"/>
+    <ellipse class="meridian" cx="310" cy="92" rx="22" ry="44" stroke-opacity="0.55" stroke-width="1.2"/>
+    <path d="M266 92 H354 M273 72 H347 M273 112 H347" stroke-opacity="0.32" stroke-width="1.1"/>
+  </g>
+  <circle class="pin" cx="326" cy="84" r="4" fill="#FBBF24"/>
+  <circle cx="294" cy="70" r="3" fill="#38BDF8"/>
+  <circle cx="306" cy="112" r="2.8" fill="#5EEAD4"/>
+
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="20" y="20" width="90" height="20" rx="10" fill="#0F2A33" stroke="#2DD4BF"/>
+    <text x="65" y="34" text-anchor="middle" fill="#99F6E4" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5" font-weight="700">FRONTEND</text>
+    <text x="20" y="76" fill="#F8FAFC" font-size="20" font-weight="700">Atlas Explorer</text>
+    <text x="20" y="99" fill="#94A3B8" font-size="12">Search countries, regions,</text>
+    <text x="20" y="116" fill="#94A3B8" font-size="12">details &amp; saved favorites.</text>
+    <rect x="20" y="138" width="186" height="26" rx="7" fill="#112A36" stroke="#1E4D57"/>
+    <text x="113" y="155" text-anchor="middle" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="10.5" font-weight="600">React · Motion · API</text>
+  </g>
+</svg>

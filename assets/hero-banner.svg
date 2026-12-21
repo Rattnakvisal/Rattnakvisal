@@ -1,0 +1,205 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Chun Rattnakvisal — Full-Stack and Mobile Developer</title>
+  <desc id="desc">Animated developer hero banner for Chun Rattnakvisal, based in Phnom Penh, Cambodia, building web apps, APIs, and Flutter mobile experiences.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1280" y2="420" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1222"/>
+      <stop offset="50%" stop-color="#091526"/>
+      <stop offset="100%" stop-color="#07101C"/>
+    </linearGradient>
+    <radialGradient id="aurora-teal" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(210 90) rotate(25) scale(480 280)">
+      <stop stop-color="#2DD4BF" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#2DD4BF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora-indigo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1060 330) rotate(-18) scale(440 280)">
+      <stop stop-color="#818CF8" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="aurora-sky" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(760 40) rotate(12) scale(340 210)">
+      <stop stop-color="#38BDF8" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent-line" x1="0" y1="0" x2="1280" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="50%" stop-color="#38BDF8"/>
+      <stop offset="100%" stop-color="#818CF8"/>
+    </linearGradient>
+    <linearGradient id="name-dot" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <linearGradient id="card-bg" x1="0" y1="0" x2="400" y2="290" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111D33" stop-opacity="0.96"/>
+      <stop offset="100%" stop-color="#0B1424" stop-opacity="0.96"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" stroke="#94A3B8" stroke-opacity="0.065" stroke-width="1"/>
+    </pattern>
+    <clipPath id="outer-clip">
+      <rect width="1280" height="420" rx="22"/>
+    </clipPath>
+    <clipPath id="cmd-clip">
+      <rect class="cmd-reveal" x="24" y="64" width="210" height="24"/>
+    </clipPath>
+    <clipPath id="out-clip">
+      <rect class="out-reveal" x="24" y="96" width="320" height="24"/>
+    </clipPath>
+  </defs>
+  <style>
+    .glow-a { transform-origin: 210px 90px; animation: driftA 11s ease-in-out infinite alternate; }
+    .glow-b { transform-origin: 1060px 330px; animation: driftB 13s ease-in-out infinite alternate; }
+    .border-beam { stroke-dasharray: 220 3180; animation: beam 8s linear infinite; }
+    .pulse-dot { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-in-out infinite; }
+    .pulse-ring { transform-box: fill-box; transform-origin: center; animation: ring 2.6s ease-out infinite; }
+    .float-card { animation: floatCard 6.5s ease-in-out infinite; }
+    .cmd-reveal { animation: typeCmd 10s steps(18, end) infinite; }
+    .out-reveal { animation: showOut 10s step-end infinite; }
+    .caret { animation: blink 1s step-end infinite; }
+    .signal-wire { stroke-dasharray: 18 240; animation: travel 4.5s linear infinite; }
+    .signal-wire-2 { animation-delay: -2.2s; }
+    .twinkle { animation: twinkle 4.2s ease-in-out infinite alternate; }
+    .twinkle-2 { animation-delay: -1.4s; }
+    .twinkle-3 { animation-delay: -2.8s; }
+    .bar-scan { animation: scan 5.5s ease-in-out infinite; }
+
+    @keyframes driftA { from { transform: translate(0, 0) scale(1); } to { transform: translate(55px, 28px) scale(1.12); } }
+    @keyframes driftB { from { transform: translate(0, 0) scale(1); } to { transform: translate(-48px, -24px) scale(1.1); } }
+    @keyframes beam { to { stroke-dashoffset: -3400; } }
+    @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(0.84); opacity: 0.72; } }
+    @keyframes ring { 0% { transform: scale(1); opacity: 0.7; } 100% { transform: scale(2.8); opacity: 0; } }
+    @keyframes floatCard { 0%, 100% { transform: translate(808px, 66px); } 50% { transform: translate(808px, 56px); } }
+    /* Keep the full command visible at 0% so frame-0 and static renderers stay legible. */
+    @keyframes typeCmd { 0%, 72% { width: 210px; } 78%, 82% { width: 0; } 98%, 100% { width: 210px; } }
+    @keyframes showOut { 0%, 74% { width: 320px; } 75%, 94% { width: 0; } 95%, 100% { width: 320px; } }
+    @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+    @keyframes travel { to { stroke-dashoffset: -258; } }
+    @keyframes twinkle { from { opacity: 0.18; } to { opacity: 0.85; } }
+    @keyframes scan { 0%, 100% { opacity: 0.35; } 50% { opacity: 0.95; } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .glow-a, .glow-b, .border-beam, .pulse-dot, .pulse-ring, .float-card,
+      .cmd-reveal, .out-reveal, .caret, .signal-wire, .twinkle, .bar-scan {
+        animation: none !important;
+      }
+      .cmd-reveal { width: 210px; }
+      .out-reveal { width: 320px; }
+    }
+  </style>
+
+  <g clip-path="url(#outer-clip)">
+    <rect width="1280" height="420" fill="url(#bg)"/>
+    <rect width="1280" height="420" fill="url(#grid)"/>
+    <ellipse class="glow-a" cx="210" cy="90" rx="480" ry="280" fill="url(#aurora-teal)"/>
+    <ellipse class="glow-b" cx="1060" cy="330" rx="440" ry="280" fill="url(#aurora-indigo)"/>
+    <ellipse cx="760" cy="40" rx="340" ry="210" fill="url(#aurora-sky)"/>
+
+    <!-- Subtle top accent bar -->
+    <rect x="0" y="0" width="1280" height="3.5" fill="url(#accent-line)"/>
+
+    <!-- Decorative connection arcs linking left identity to right workspace card -->
+    <g stroke="#1E334F" stroke-width="1.5" fill="none">
+      <path d="M675 130 C735 130, 745 148, 808 148"/>
+      <path d="M675 290 C740 290, 750 268, 808 268"/>
+      <path d="M760 210 H808"/>
+    </g>
+    <g stroke="#2DD4BF" stroke-width="2.5" stroke-linecap="round" fill="none">
+      <path class="signal-wire" d="M675 130 C735 130, 745 148, 808 148"/>
+    </g>
+    <g stroke="#818CF8" stroke-width="2.5" stroke-linecap="round" fill="none">
+      <path class="signal-wire signal-wire-2" d="M675 290 C740 290, 750 268, 808 268"/>
+    </g>
+
+    <!-- Floating micro particles -->
+    <circle class="twinkle" cx="722" cy="86" r="2.5" fill="#5EEAD4"/>
+    <circle class="twinkle twinkle-2" cx="748" cy="342" r="2" fill="#818CF8"/>
+    <circle class="twinkle twinkle-3" cx="1236" cy="112" r="2.5" fill="#38BDF8"/>
+    <circle class="twinkle" cx="1224" cy="368" r="2" fill="#5EEAD4"/>
+    <circle class="twinkle twinkle-2" cx="634" cy="60" r="1.8" fill="#94A3B8"/>
+
+    <!-- Outer glass border + animated beam -->
+    <rect x="1" y="1" width="1278" height="418" rx="21" stroke="#1E2E4A" stroke-width="1.5"/>
+    <rect class="border-beam" x="1" y="1" width="1278" height="418" rx="21" stroke="url(#accent-line)" stroke-width="2"/>
+
+    <!-- Left column: Identity -->
+    <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
+      <!-- Live status pill -->
+      <rect x="62" y="48" width="352" height="30" rx="15" fill="#0F292E" stroke="#1F5152"/>
+      <circle class="pulse-ring" cx="81" cy="63" r="5" fill="#2DD4BF"/>
+      <circle class="pulse-dot" cx="81" cy="63" r="4.5" fill="#2DD4BF"/>
+      <text x="97" y="68" fill="#99F6E4" font-size="11.5" font-weight="600" letter-spacing="1.2">OPEN TO JUNIOR ROLES &amp; COLLABORATION</text>
+
+      <!-- Name & subtitle (always full opacity so static/mobile renderers stay crisp) -->
+      <text x="60" y="148" fill="#F8FAFC" font-size="56" font-weight="800" letter-spacing="-1.6">Chun Rattnakvisal<tspan fill="url(#name-dot)">.</tspan></text>
+      <text x="62" y="191" fill="#5EEAD4" font-size="22" font-weight="600">Full-Stack &amp; Mobile Developer</text>
+      <text x="62" y="232" fill="#CBD5E1" font-size="18.5">Building connected web apps, REST APIs, and Flutter mobile</text>
+      <text x="62" y="258" fill="#94A3B8" font-size="18">experiences with clean architecture and thoughtful UX.</text>
+
+      <!-- Location & role metadata -->
+      <g fill="#94A3B8" font-size="13.5" font-weight="500">
+        <circle cx="69" cy="298" r="3" fill="#38BDF8"/>
+        <text x="80" y="303">Phnom Penh, Cambodia (UTC+7)</text>
+        <circle cx="305" cy="298" r="3" fill="#818CF8"/>
+        <text x="316" y="303">BIT @ ACLEDA University of Business</text>
+      </g>
+
+      <!-- Core stack pills -->
+      <g transform="translate(62 332)" font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="12" font-weight="600">
+        <rect x="0" y="0" width="90" height="32" rx="8" fill="#132238" stroke="#263B59"/>
+        <circle cx="15" cy="16" r="3.5" fill="#FF2D20"/>
+        <text x="26" y="20" fill="#E2E8F0">Laravel</text>
+
+        <rect x="102" y="0" width="118" height="32" rx="8" fill="#132238" stroke="#263B59"/>
+        <circle cx="117" cy="16" r="3.5" fill="#60A5FA"/>
+        <text x="128" y="20" fill="#E2E8F0">ASP.NET Core</text>
+
+        <rect x="232" y="0" width="88" height="32" rx="8" fill="#132238" stroke="#263B59"/>
+        <circle cx="247" cy="16" r="3.5" fill="#38BDF8"/>
+        <text x="258" y="20" fill="#E2E8F0">Flutter</text>
+
+        <rect x="332" y="0" width="76" height="32" rx="8" fill="#132238" stroke="#263B59"/>
+        <circle cx="347" cy="16" r="3.5" fill="#61DAFB"/>
+        <text x="358" y="20" fill="#E2E8F0">React</text>
+
+        <rect x="420" y="0" width="122" height="32" rx="8" fill="#132238" stroke="#263B59"/>
+        <circle cx="435" cy="16" r="3.5" fill="#4ADE80"/>
+        <text x="446" y="20" fill="#E2E8F0">Spring Boot*</text>
+      </g>
+      <text x="62" y="388" fill="#64748B" font-size="11.5" font-family="'Segoe UI', Arial, sans-serif">* Currently deepening Java, Spring Boot, system design &amp; automated testing</text>
+    </g>
+
+    <!-- Right column: Floating animated code / terminal card -->
+    <g class="float-card" transform="translate(808 66)">
+      <rect x="0" y="8" width="408" height="288" rx="18" fill="#030712" opacity="0.45"/>
+      <rect width="408" height="288" rx="16" fill="url(#card-bg)" stroke="#253858" stroke-width="1.5"/>
+      <!-- Title bar -->
+      <path d="M0 42H408" stroke="#1E2E4A"/>
+      <circle cx="22" cy="21" r="5.5" fill="#F87171"/>
+      <circle cx="42" cy="21" r="5.5" fill="#FBBF24"/>
+      <circle cx="62" cy="21" r="5.5" fill="#34D399"/>
+      <text x="204" y="25" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5">visal@phnom-penh — ~/profile</text>
+
+      <!-- Terminal content -->
+      <g font-family="'Cascadia Code', 'Fira Code', Consolas, monospace" font-size="13.5">
+        <text x="24" y="80" fill="#5EEAD4">$</text>
+        <g clip-path="url(#cmd-clip)">
+          <text x="40" y="80" fill="#F1F5F9">cat developer.json</text>
+        </g>
+        <rect class="caret" x="193" y="68" width="7" height="14" rx="1" fill="#2DD4BF"/>
+
+        <g clip-path="url(#out-clip)">
+          <text x="24" y="112" fill="#64748B">// live github ecosystem</text>
+        </g>
+
+        <text x="24" y="140" fill="#94A3B8">{</text>
+        <text x="40" y="164" fill="#7DD3FC">"handle"<tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">"@Rattnakvisal"</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="40" y="188" fill="#7DD3FC">"flagship"<tspan fill="#94A3B8">: </tspan><tspan fill="#C4B5FD">"WorkMind (Web + Android)"</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="40" y="212" fill="#7DD3FC">"repos"<tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">11</tspan><tspan fill="#94A3B8">, </tspan><tspan fill="#7DD3FC">"live_apps"</tspan><tspan fill="#94A3B8">: </tspan><tspan fill="#FDE68A">2</tspan><tspan fill="#94A3B8">,</tspan></text>
+        <text x="40" y="236" fill="#7DD3FC">"focus"<tspan fill="#94A3B8">: </tspan><tspan fill="#86EFAC">["APIs", "UI", "AI", "SQL"]</tspan></text>
+        <text x="24" y="260" fill="#94A3B8">}</text>
+
+        <!-- Bottom subtle animated status strip -->
+        <rect class="bar-scan" x="24" y="271" width="360" height="3" rx="1.5" fill="url(#accent-line)"/>
+      </g>
+    </g>
+  </g>
+</svg>

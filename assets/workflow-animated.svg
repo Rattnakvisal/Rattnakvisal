@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="176" viewBox="0 0 1200 176" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">How I Build — Four-Step Workflow</title>
+  <desc id="desc">Animated four-stage engineering flow: Understand, Model and Secure, Build and Connect, Verify and Ship.</desc>
+  <defs>
+    <linearGradient id="wf-bg" x1="0" y1="0" x2="1200" y2="176" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1222"/>
+      <stop offset="1" stop-color="#08111F"/>
+    </linearGradient>
+    <linearGradient id="wf-line" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2DD4BF"/>
+      <stop offset="0.5" stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#818CF8"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .step-pkt { stroke-dasharray: 14 260; animation: movePkt 4s linear infinite; }
+    .sp2 { animation-delay: -1.3s; }
+    .sp3 { animation-delay: -2.6s; }
+    .card { animation: activeStep 8s ease-in-out infinite; }
+    .c2 { animation-delay: -6s; }
+    .c3 { animation-delay: -4s; }
+    .c4 { animation-delay: -2s; }
+    @keyframes movePkt { to { stroke-dashoffset: -274; } }
+    @keyframes activeStep {
+      0%, 24% { stroke-opacity: 1; }
+      25%, 100% { stroke-opacity: 0.3; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .step-pkt, .card { animation: none !important; }
+      .card { stroke-opacity: 0.7; }
+    }
+  </style>
+
+  <rect width="1200" height="176" rx="20" fill="url(#wf-bg)"/>
+  <rect x="1" y="1" width="1198" height="174" rx="19" stroke="#1E2E4A" stroke-width="1.5"/>
+
+  <!-- Connectors behind cards -->
+  <g stroke="#253858" stroke-width="2">
+    <line x1="274" y1="88" x2="316" y2="88"/>
+    <line x1="576" y1="88" x2="618" y2="88"/>
+    <line x1="878" y1="88" x2="920" y2="88"/>
+  </g>
+  <g stroke-width="3" stroke-linecap="round">
+    <line class="step-pkt" stroke="#2DD4BF" x1="274" y1="88" x2="316" y2="88"/>
+    <line class="step-pkt sp2" stroke="#38BDF8" x1="576" y1="88" x2="618" y2="88"/>
+    <line class="step-pkt sp3" stroke="#818CF8" x1="878" y1="88" x2="920" y2="88"/>
+  </g>
+
+  <!-- Step 1 -->
+  <rect class="card" x="28" y="34" width="246" height="108" rx="14" fill="#101A2F" stroke="#2DD4BF" stroke-width="1.6"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="46" y="50" width="32" height="22" rx="6" fill="#0F2D30"/>
+    <text x="62" y="65" text-anchor="middle" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700">01</text>
+    <text x="46" y="96" fill="#F8FAFC" font-size="16" font-weight="700">Understand</text>
+    <text x="46" y="117" fill="#94A3B8" font-size="12">Map users, workflows &amp;</text>
+    <text x="46" y="132" fill="#94A3B8" font-size="12">business rules clearly.</text>
+  </g>
+
+  <!-- Step 2 -->
+  <rect class="card c2" x="316" y="34" width="260" height="108" rx="14" fill="#101A2F" stroke="#38BDF8" stroke-width="1.6"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="334" y="50" width="32" height="22" rx="6" fill="#0E2A3D"/>
+    <text x="350" y="65" text-anchor="middle" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700">02</text>
+    <text x="334" y="96" fill="#F8FAFC" font-size="16" font-weight="700">Model &amp; Secure</text>
+    <text x="334" y="117" fill="#94A3B8" font-size="12">Design schemas, validation,</text>
+    <text x="334" y="132" fill="#94A3B8" font-size="12">auth tokens &amp; role checks.</text>
+  </g>
+
+  <!-- Step 3 -->
+  <rect class="card c3" x="618" y="34" width="260" height="108" rx="14" fill="#101A2F" stroke="#818CF8" stroke-width="1.6"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="636" y="50" width="32" height="22" rx="6" fill="#1E1F3F"/>
+    <text x="652" y="65" text-anchor="middle" fill="#C4B5FD" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700">03</text>
+    <text x="636" y="96" fill="#F8FAFC" font-size="16" font-weight="700">Build &amp; Connect</text>
+    <text x="636" y="117" fill="#94A3B8" font-size="12">Unite web UI, Flutter app,</text>
+    <text x="636" y="132" fill="#94A3B8" font-size="12">REST APIs &amp; databases.</text>
+  </g>
+
+  <!-- Step 4 -->
+  <rect class="card c4" x="920" y="34" width="252" height="108" rx="14" fill="#101A2F" stroke="#4ADE80" stroke-width="1.6"/>
+  <g font-family="'Segoe UI', Arial, sans-serif">
+    <rect x="938" y="50" width="32" height="22" rx="6" fill="#102E24"/>
+    <text x="954" y="65" text-anchor="middle" fill="#86EFAC" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="700">04</text>
+    <text x="938" y="96" fill="#F8FAFC" font-size="16" font-weight="700">Verify &amp; Ship</text>
+    <text x="938" y="117" fill="#94A3B8" font-size="12">Test edge cases, run checks</text>
+    <text x="938" y="132" fill="#94A3B8" font-size="12">&amp; document clear setup.</text>
+  </g>
+</svg>

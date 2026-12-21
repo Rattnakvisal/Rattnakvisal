@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="585" height="214" viewBox="0 0 585 214" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Top Languages Across Public Repositories</title>
+  <desc id="desc">Language share by repository byte counts from GitHub API.</desc>
+  <defs>
+    <linearGradient id="lg-bg" x1="0" y1="0" x2="585" y2="214" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#0B1222"/><stop offset="1" stop-color="#0E1930"/>
+    </linearGradient>
+    <linearGradient id="lg-accent" x1="0" y1="0" x2="585" y2="0" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/><stop offset="1" stop-color="#A78BFA"/>
+    </linearGradient>
+    <clipPath id="stack-clip"><rect x="26" y="52" width="533" height="10" rx="5"/></clipPath>
+  </defs>
+  <style>
+    /* Keep bars full-width on frame 0 and shimmer gently for live feel. */
+    .lang-bar { animation: barBreath 4s ease-in-out infinite; }
+    @keyframes barBreath { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }
+    @media (prefers-reduced-motion: reduce) { .lang-bar { animation: none !important; } }
+  </style>
+  <rect width="585" height="214" rx="18" fill="url(#lg-bg)"/>
+  <rect x="1" y="1" width="583" height="212" rx="17" stroke="#1E2E4A" stroke-width="1.4"/>
+  <rect x="0" y="0" width="585" height="3" rx="1.5" fill="url(#lg-accent)"/>
+
+  <g font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif">
+    <text x="26" y="34" fill="#7DD3FC" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">LANGUAGE MIX (REPO BYTES)</text>
+    <text x="559" y="34" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">TOP 6 · LIVE API</text>
+    <rect x="26" y="52" width="533" height="10" rx="5" fill="#182640"/>
+    <g clip-path="url(#stack-clip)"><rect x="26.0" y="52" width="165.2" height="10" fill="#818CF8"/><rect x="191.2" y="52" width="147.0" height="10" fill="#F472B6"/><rect x="338.2" y="52" width="74.7" height="10" fill="#38BDF8"/><rect x="412.9" y="52" width="66.2" height="10" fill="#FACC15"/><rect x="479.1" y="52" width="38.4" height="10" fill="#22D3EE"/><rect x="517.5" y="52" width="19.9" height="10" fill="#60A5FA"/></g>
+    <g transform="translate(26 82)"><circle cx="6" cy="8" r="4" fill="#818CF8"/><text x="17" y="12" fill="#E2E8F0" font-size="12.5" font-weight="600">PHP</text><text x="258" y="12" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">31.0%</text><rect x="0" y="20" width="258" height="6" rx="3" fill="#182640"/><rect class="lang-bar" style="animation-delay:0.00s" x="0" y="20" width="80.0" height="6" rx="3" fill="#818CF8"/></g><g transform="translate(300 82)"><circle cx="6" cy="8" r="4" fill="#F472B6"/><text x="17" y="12" fill="#E2E8F0" font-size="12.5" font-weight="600">Blade</text><text x="258" y="12" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">27.6%</text><rect x="0" y="20" width="258" height="6" rx="3" fill="#182640"/><rect class="lang-bar" style="animation-delay:0.12s" x="0" y="20" width="71.2" height="6" rx="3" fill="#F472B6"/></g><g transform="translate(26 122)"><circle cx="6" cy="8" r="4" fill="#38BDF8"/><text x="17" y="12" fill="#E2E8F0" font-size="12.5" font-weight="600">Dart</text><text x="258" y="12" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">14.0%</text><rect x="0" y="20" width="258" height="6" rx="3" fill="#182640"/><rect class="lang-bar" style="animation-delay:0.24s" x="0" y="20" width="36.2" height="6" rx="3" fill="#38BDF8"/></g><g transform="translate(300 122)"><circle cx="6" cy="8" r="4" fill="#FACC15"/><text x="17" y="12" fill="#E2E8F0" font-size="12.5" font-weight="600">JavaScript</text><text x="258" y="12" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">12.4%</text><rect x="0" y="20" width="258" height="6" rx="3" fill="#182640"/><rect class="lang-bar" style="animation-delay:0.36s" x="0" y="20" width="32.0" height="6" rx="3" fill="#FACC15"/></g><g transform="translate(26 162)"><circle cx="6" cy="8" r="4" fill="#22D3EE"/><text x="17" y="12" fill="#E2E8F0" font-size="12.5" font-weight="600">CSS</text><text x="258" y="12" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">7.2%</text><rect x="0" y="20" width="258" height="6" rx="3" fill="#182640"/><rect class="lang-bar" style="animation-delay:0.48s" x="0" y="20" width="18.6" height="6" rx="3" fill="#22D3EE"/></g><g transform="translate(300 162)"><circle cx="6" cy="8" r="4" fill="#60A5FA"/><text x="17" y="12" fill="#E2E8F0" font-size="12.5" font-weight="600">C#</text><text x="258" y="12" text-anchor="end" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="11">3.7%</text><rect x="0" y="20" width="258" height="6" rx="3" fill="#182640"/><rect class="lang-bar" style="animation-delay:0.60s" x="0" y="20" width="9.6" height="6" rx="3" fill="#60A5FA"/></g>
+  </g>
+</svg>
