@@ -27,7 +27,7 @@
   <g font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif">
     <circle class="dot-live" cx="28" cy="30" r="4" fill="#4ADE80"/>
     <text x="41" y="34" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11.5" font-weight="600" letter-spacing="1.4">GITHUB OVERVIEW</text>
-    <text x="557" y="34" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">UPDATED 2026-12-25</text>
+    <text x="557" y="34" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">UPDATED 2026-12-26</text>
 
     <!-- Stat grid (left) -->
     <g transform="translate(26 56)">
