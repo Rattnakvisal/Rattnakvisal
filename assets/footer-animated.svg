@@ -1,18 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="142" viewBox="0 0 1200 142" fill="none" role="img" aria-labelledby="title desc">
-  <title id="title">Build with care. Keep improving.</title>
-  <desc id="desc">Animated closing banner with contact message and Phnom Penh developer coordinates.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="136" viewBox="0 0 1200 136" fill="none" role="img" aria-labelledby="title desc">
+  <title id="title">Build with care. Ship with clarity.</title>
+  <desc id="desc">Animated closing banner with availability status, email contact, and Phnom Penh coordinates.</desc>
   <defs>
-    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="142" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#0B1222"/>
-      <stop offset="0.55" stop-color="#0E172B"/>
-      <stop offset="1" stop-color="#11152C"/>
+    <linearGradient id="fbg" x1="0" y1="0" x2="1200" y2="136" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#080E1C"/>
+      <stop offset="0.55" stop-color="#0C162A"/>
+      <stop offset="1" stop-color="#10152B"/>
     </linearGradient>
     <linearGradient id="faccent" x1="0" y1="0" x2="1200" y2="0" gradientUnits="userSpaceOnUse">
       <stop stop-color="#2DD4BF"/>
       <stop offset="0.5" stop-color="#38BDF8"/>
       <stop offset="1" stop-color="#818CF8"/>
     </linearGradient>
-    <clipPath id="fclip"><rect width="1200" height="142" rx="20"/></clipPath>
+    <clipPath id="fclip"><rect width="1200" height="136" rx="20"/></clipPath>
   </defs>
   <style>
     .wave1 { stroke-dasharray: 16 12; animation: flow 10s linear infinite; }
@@ -26,20 +26,21 @@
     @media (prefers-reduced-motion: reduce) { .wave1, .wave2, .mark, .dot { animation: none; } }
   </style>
   <g clip-path="url(#fclip)">
-    <rect width="1200" height="142" fill="url(#fbg)"/>
+    <rect width="1200" height="136" fill="url(#fbg)"/>
     <rect width="1200" height="3" fill="url(#faccent)"/>
-    <path class="wave2" d="M680 142 C780 142, 810 42, 920 42 S1080 132, 1200 54" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="2"/>
-    <path class="wave1" d="M740 142 C840 142, 865 24, 975 24 S1105 118, 1200 32" stroke="#2DD4BF" stroke-opacity="0.32" stroke-width="2"/>
-    <rect x="44" y="38" width="4" height="66" rx="2" fill="url(#faccent)"/>
+    <path class="wave2" d="M680 136 C780 136, 810 40, 920 40 S1080 126, 1200 50" stroke="#38BDF8" stroke-opacity="0.2" stroke-width="2"/>
+    <path class="wave1" d="M740 136 C840 136, 865 24, 975 24 S1105 112, 1200 30" stroke="#2DD4BF" stroke-opacity="0.32" stroke-width="2"/>
+    <rect x="44" y="34" width="4" height="68" rx="2" fill="url(#faccent)"/>
     <g font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, Roboto, Helvetica, Arial, sans-serif">
-      <text x="66" y="68" fill="#F8FAFC" font-size="25" font-weight="700">Build with care. Keep improving.</text>
-      <text x="66" y="96" fill="#94A3B8" font-size="14.5">Open to Software Developer roles and meaningful collaboration.</text>
+      <text x="66" y="64" fill="#F8FAFC" font-size="24" font-weight="700">Build with care. Ship with clarity.</text>
+      <text x="66" y="92" fill="#94A3B8" font-size="14">Open to Software Developer roles, internships, and meaningful engineering collaboration.</text>
     </g>
-    <g font-family="'Cascadia Code', Consolas, monospace" font-size="11" fill="#64748B">
-      <circle class="dot" cx="952" cy="108" r="3" fill="#2DD4BF"/>
-      <text x="1152" y="112" text-anchor="end" fill="#94A3B8">PHNOM PENH · 11.55°N 104.92°E</text>
-      <text class="mark" x="1152" y="70" text-anchor="end" font-size="30" font-weight="700" fill="url(#faccent)">&lt;/&gt;</text>
+    <g font-family="'Cascadia Code', Consolas, monospace" font-size="10.8" fill="#94A3B8">
+      <text class="mark" x="1152" y="60" text-anchor="end" font-size="28" font-weight="700" fill="url(#faccent)">&lt;/&gt;</text>
+      <text x="1152" y="88" text-anchor="end" fill="#CBD5E1">chunrattnakvisal2005@gmail.com</text>
+      <circle class="dot" cx="947" cy="107" r="3" fill="#4ADE80"/>
+      <text x="1152" y="111" text-anchor="end" fill="#64748B">PHNOM PENH · 11.55°N 104.92°E</text>
     </g>
   </g>
-  <rect x="1" y="1" width="1198" height="140" rx="19" stroke="#1E2E4A" stroke-width="1.5"/>
+  <rect x="1" y="1" width="1198" height="134" rx="19" stroke="#1E2E4A" stroke-width="1.5"/>
 </svg>

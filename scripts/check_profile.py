@@ -27,6 +27,7 @@ class ReadmeHTMLChecker(HTMLParser):
     def __init__(self) -> None:
         super().__init__(convert_charrefs=True)
         self.tags: list[str] = []
+        self.anchors: set[str] = set()
         self.links: list[str] = []
         self.images: list[tuple[str, str]] = []
         self.errors: list[str] = []
@@ -39,6 +40,8 @@ class ReadmeHTMLChecker(HTMLParser):
         for key in attr_map:
             if key.startswith("on"):
                 self.errors.append(f"Disallowed event handler attribute '{key}' on <{low}>")
+        if attr_map.get("id"):
+            self.anchors.add(attr_map["id"])
         if low == "a" and "href" in attr_map:
             self.links.append(attr_map["href"])
         if low == "img":
@@ -126,9 +129,14 @@ def main() -> int:
     all_links = set(parser.links) | set(md_links)
     all_images = list(parser.images) + list(md_images)
 
-    # Validate unique references.
+    referenced_files: set[Path] = set()
+
+    # Validate unique references, including internal Quick-Jump anchors.
     for target in sorted(all_links):
         if target.startswith("#"):
+            anchor_id = target[1:]
+            if anchor_id and anchor_id not in parser.anchors:
+                errors.append(f"Missing anchor target for internal link: {target}")
             continue
         url = urlsplit(target)
         if url.scheme:
@@ -140,6 +148,8 @@ def main() -> int:
         file = (ROOT / unquote(url.path)).resolve()
         if not file.is_relative_to(ROOT) or not file.is_file():
             errors.append(f"Missing or invalid local link target: {target}")
+        else:
+            referenced_files.add(file)
 
     seen_files: set[Path] = set()
     total_bytes = 0
@@ -153,6 +163,7 @@ def main() -> int:
         if not file.is_relative_to(ROOT) or not file.is_file():
             errors.append(f"Missing local image file: {target}")
             continue
+        referenced_files.add(file)
         if file in seen_files:
             continue
         seen_files.add(file)
@@ -177,6 +188,14 @@ def main() -> int:
         else:
             errors.append(f"Unsupported image format: {target}")
 
+    # Guard against leftover legacy files bloating the profile repository.
+    assets_dir = ROOT / "assets"
+    if assets_dir.is_dir():
+        for asset in sorted(assets_dir.rglob("*")):
+            if asset.is_file() and asset.resolve() not in referenced_files:
+                rel_asset = asset.relative_to(ROOT).as_posix()
+                errors.append(f"Unused orphan asset in assets/: {rel_asset}")
+
     if total_bytes > MAX_TOTAL_BYTES:
         errors.append(f"Profile images exceed {MAX_TOTAL_BYTES:,} byte budget: {total_bytes:,} bytes")
 
@@ -184,8 +203,8 @@ def main() -> int:
         print("\n".join(f"ERROR: {err}" for err in errors), file=sys.stderr)
         return 1
 
-    print(f"PASS: {len(all_images)} image refs ({len(seen_files)} unique files), {len(all_links)} unique links")
-    print(f"PASS: HTML safety + SVG hygiene + PNG/JPEG/GIF checks; {total_bytes:,} unique image bytes")
+    print(f"PASS: {len(all_images)} image refs ({len(seen_files)} unique files), {len(all_links)} unique links, 0 orphan assets")
+    print(f"PASS: HTML safety + anchor targets + SVG hygiene + PNG/JPEG/GIF checks; {total_bytes:,} unique image bytes")
     return 0
 
 
