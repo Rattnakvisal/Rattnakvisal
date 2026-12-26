@@ -190,7 +190,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** and a **F
 
 </td>
 <td width="42%" valign="middle" align="center">
-  <img src="assets/coding-room.svg" width="100%" alt="Animated illustration of a developer coding beside a rainy city window with a warm lamp and steaming coffee." />
+  <img src="assets/coding-room.gif" width="100%" alt="Realistic animated late-night coding room with rain falling outside a city window, live IDE typing, warm desk lamp glow, and rising coffee steam." />
 </td>
 </tr>
 </table>
