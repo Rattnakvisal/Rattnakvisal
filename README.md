@@ -70,9 +70,9 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** and a **F
 </td>
 <td width="50%" valign="top">
   <a href="https://github.com/Rattnakvisal/school-management-system">
-    <img src="assets/school-preview.jpg" width="100%" alt="Schooli School Management System admin dashboard and public website" />
+    <img src="assets/school-preview.jpg" width="100%" alt="TechBridge School Management System showcasing Admin, Student, and Teacher dashboards" />
   </a>
-  <h3>02 · <a href="https://github.com/Rattnakvisal/school-management-system">Schooli · School Management</a></h3>
+  <h3>02 · <a href="https://github.com/Rattnakvisal/school-management-system">TechBridge · School Management</a></h3>
   <p><sub><strong>Education Platform · Laravel 12</strong></sub></p>
   <p>Public website plus role-based workspaces (admin, staff, teacher, student) covering classes, attendance, assignments, grades, payments, PDF/Excel exports, Google OAuth, and Telegram OTP.</p>
   <p><code>Laravel 12</code> <code>MySQL 8</code> <code>Tailwind 4</code> <code>Vite 7</code> <code>Docker</code></p>
