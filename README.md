@@ -167,7 +167,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** and a **F
   <img src="assets/experience-bento.svg" width="100%" alt="Experience and Engineering Approach: Software Developer Intern at ACLEDA University of Business (Jun 2025 to Mar 2026) building ASP.NET Core 9 MVC and SQL Server systems, 4th-year BIT student at AUB, ICT Professional Training Center graduate, and four-step engineering workflow (Understand, Model and Secure, Build and Connect, Verify and Ship)." />
 </td>
 <td width="42%" valign="middle" align="center">
-  <img src="assets/coding-room.gif" width="100%" alt="Realistic animated late-night coding room with rain falling outside a city window, live IDE typing, warm desk lamp glow, and rising coffee steam." />
+  <img src="assets/coding-room.gif" width="100%" alt="3D layered paper-cutout shadow-box animation of a rainy late-night coding room with falling paper rain strips, twinkling city windows, backlit IDE typing, warm desk lamp glow, and rising coffee steam." />
 </td>
 </tr>
 </table>
