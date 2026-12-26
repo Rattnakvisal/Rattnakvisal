@@ -163,31 +163,8 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** and a **F
 
 <table>
 <tr>
-<td width="58%" valign="top">
-
-### Professional Experience
-
-**Software Developer Intern — ACLEDA University of Business**
-`Jun 2025 – Mar 2026` · *Phnom Penh, Cambodia*
-
-- Built web application features with **ASP.NET Core 9 MVC**, **EF Core**, and **Microsoft SQL Server**.
-- Implemented responsive **Razor Views** and interactive JavaScript workflows for the university Library Management System.
-- Collaborated via **Git & GitHub**, debugging, testing, and refining UI usability across roles.
-
-### Education & Training
-
-- **Bachelor of Business Information Technology** (4th Year) — *ACLEDA University of Business* (`2023 – Present`)
-- **ICT Professional Training Center** — *Frontend, Backend & UI/UX Design* (`2024 – 2025`)
-
-### How I Build
-
-1. **Understand** — Map users, roles, and real operational rules before writing code.
-2. **Model & Secure** — Design relational schemas, request validation, and role-based auth.
-3. **Build & Connect** — Pair responsive web/mobile UIs with clean REST APIs.
-4. **Verify & Ship** — Check edge cases, document setup clearly, and automate validation.
-
-> **Currently leveling up:** `Java & Spring Boot` · `System Design` · `Automated Testing` · `CI/CD`
-
+<td width="58%" valign="middle" align="center">
+  <img src="assets/experience-bento.svg" width="100%" alt="Experience and Engineering Approach: Software Developer Intern at ACLEDA University of Business (Jun 2025 to Mar 2026) building ASP.NET Core 9 MVC and SQL Server systems, 4th-year BIT student at AUB, ICT Professional Training Center graduate, and four-step engineering workflow (Understand, Model and Secure, Build and Connect, Verify and Ship)." />
 </td>
 <td width="42%" valign="middle" align="center">
   <img src="assets/coding-room.gif" width="100%" alt="Realistic animated late-night coding room with rain falling outside a city window, live IDE typing, warm desk lamp glow, and rising coffee steam." />
