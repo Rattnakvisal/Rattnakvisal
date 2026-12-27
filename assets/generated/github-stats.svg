@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="585" height="220" viewBox="0 0 585 220" fill="none" role="img" aria-labelledby="title desc">
   <title id="title">Engineering Snapshot for Rattnakvisal</title>
-  <desc id="desc">Shipped public projects: 10, active in last 90 days: 5, stars: 9, followers: 5.</desc>
+  <desc id="desc">Shipped public projects: 10, active in last 90 days: 6, stars: 7, followers: 5.</desc>
   <defs>
     <linearGradient id="st-bg" x1="0" y1="0" x2="585" y2="220" gradientUnits="userSpaceOnUse">
       <stop stop-color="#080E1C"/><stop offset="1" stop-color="#0B1528"/>
@@ -10,7 +10,7 @@
     </linearGradient>
   </defs>
   <style>
-    .ring-arc { stroke-dasharray: 135.1 270.2; animation: ringGlow 3.6s ease-in-out infinite; }
+    .ring-arc { stroke-dasharray: 162.1 270.2; animation: ringGlow 3.6s ease-in-out infinite; }
     .dot-live { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
     .stat-card { animation: cardPulse 5s ease-in-out infinite; }
     .r2 { animation-delay: -1.2s; } .r3 { animation-delay: -2.4s; } .r4 { animation-delay: -3.6s; }
@@ -26,18 +26,18 @@
   <g font-family="'Segoe UI', -apple-system, Roboto, Helvetica, Arial, sans-serif">
     <circle class="dot-live" cx="28" cy="30" r="4" fill="#4ADE80"/>
     <text x="41" y="34" fill="#5EEAD4" font-family="'Cascadia Code', Consolas, monospace" font-size="11.2" font-weight="600" letter-spacing="1.4">ENGINEERING SNAPSHOT</text>
-    <text x="559" y="34" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">UPDATED 2026-12-26</text>
+    <text x="559" y="34" text-anchor="end" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="10">UPDATED 2026-12-27</text>
 
-    <g transform="translate(26 54)"><rect class="stat-card" width="184" height="62" rx="12" fill="#0F1B30" stroke="#2DD4BF" stroke-opacity="0.7"/><text x="15" y="23" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">CONTRIBUTIONS (1Y)</text><text x="15" y="48" fill="#5EEAD4" font-size="24" font-weight="700">409</text></g><g transform="translate(222 54)"><rect class="stat-card r2" width="184" height="62" rx="12" fill="#0F1B30" stroke="#38BDF8" stroke-opacity="0.7"/><text x="15" y="23" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">ACTIVE DAYS (1Y)</text><text x="15" y="48" fill="#7DD3FC" font-size="24" font-weight="700">140</text></g><g transform="translate(26 128)"><rect class="stat-card r3" width="184" height="62" rx="12" fill="#0F1B30" stroke="#818CF8" stroke-opacity="0.7"/><text x="15" y="23" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">SHIPPED PROJECTS</text><text x="15" y="48" fill="#F8FAFC" font-size="24" font-weight="700">10</text></g><g transform="translate(222 128)"><rect class="stat-card r4" width="184" height="62" rx="12" fill="#0F1B30" stroke="#F59E0B" stroke-opacity="0.7"/><text x="15" y="23" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">LONGEST STREAK</text><text x="15" y="48" fill="#FCD34D" font-size="24" font-weight="700">11d</text></g>
+    <g transform="translate(26 54)"><rect class="stat-card" width="184" height="62" rx="12" fill="#0F1B30" stroke="#2DD4BF" stroke-opacity="0.7"/><text x="15" y="23" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">CONTRIBUTIONS (1Y)</text><text x="15" y="48" fill="#5EEAD4" font-size="24" font-weight="700">311</text></g><g transform="translate(222 54)"><rect class="stat-card r2" width="184" height="62" rx="12" fill="#0F1B30" stroke="#38BDF8" stroke-opacity="0.7"/><text x="15" y="23" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">ACTIVE DAYS (1Y)</text><text x="15" y="48" fill="#7DD3FC" font-size="24" font-weight="700">101</text></g><g transform="translate(26 128)"><rect class="stat-card r3" width="184" height="62" rx="12" fill="#0F1B30" stroke="#818CF8" stroke-opacity="0.7"/><text x="15" y="23" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">SHIPPED PROJECTS</text><text x="15" y="48" fill="#F8FAFC" font-size="24" font-weight="700">10</text></g><g transform="translate(222 128)"><rect class="stat-card r4" width="184" height="62" rx="12" fill="#0F1B30" stroke="#F59E0B" stroke-opacity="0.7"/><text x="15" y="23" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9.8" font-weight="600">LONGEST STREAK</text><text x="15" y="48" fill="#FCD34D" font-size="24" font-weight="700">10d</text></g>
 
     <!-- 90-day active repo ring (right) -->
     <g transform="translate(495 120)">
       <circle cx="0" cy="0" r="43" stroke="#1E2E4A" stroke-width="8" fill="none"/>
       <circle class="ring-arc" cx="0" cy="0" r="43" stroke="url(#st-accent)" stroke-width="8" stroke-linecap="round" fill="none"
-              transform="rotate(-90)" stroke-dasharray="135.1 270.2"/>
-      <text x="0" y="3" text-anchor="middle" fill="#F8FAFC" font-size="19" font-weight="700">50%</text>
+              transform="rotate(-90)" stroke-dasharray="162.1 270.2"/>
+      <text x="0" y="3" text-anchor="middle" fill="#F8FAFC" font-size="19" font-weight="700">60%</text>
       <text x="0" y="19" text-anchor="middle" fill="#94A3B8" font-family="'Cascadia Code', Consolas, monospace" font-size="9">ACTIVE 90D</text>
-      <text x="0" y="72" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5">★ 9 · 5 followers</text>
+      <text x="0" y="72" text-anchor="middle" fill="#64748B" font-family="'Cascadia Code', Consolas, monospace" font-size="9.5">★ 7 · 5 followers</text>
     </g>
   </g>
 </svg>
