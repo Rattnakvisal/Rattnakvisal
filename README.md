@@ -69,14 +69,14 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** and a **F
   <p><a href="https://github.com/Rattnakvisal/Library-Management-system"><strong>View Source →</strong></a></p>
 </td>
 <td width="50%" valign="top">
-  <a href="https://github.com/Rattnakvisal/school-management-system">
+  <a href="https://chunrattnakvisal.gumroad.com/l/school-management-system">
     <img src="assets/school-preview.jpg" width="100%" alt="TechBridge School Management System showcasing Admin, Student, and Teacher dashboards" />
   </a>
-  <h3>02 · <a href="https://github.com/Rattnakvisal/school-management-system">TechBridge · School Management</a></h3>
-  <p><sub><strong>Education Platform · Laravel 12</strong></sub></p>
+  <h3>02 · <a href="https://chunrattnakvisal.gumroad.com/l/school-management-system">TechBridge · School Management</a></h3>
+  <p><sub><strong>Education Platform · Laravel 12 · Full Source Code</strong></sub></p>
   <p>Public website plus role-based workspaces (admin, staff, teacher, student) covering classes, attendance, assignments, grades, payments, PDF/Excel exports, Google OAuth, and Telegram OTP.</p>
   <p><code>Laravel 12</code> <code>MySQL 8</code> <code>Tailwind 4</code> <code>Vite 7</code> <code>Docker</code></p>
-  <p><a href="https://github.com/Rattnakvisal/school-management-system"><strong>View Source →</strong></a></p>
+  <p><a href="https://chunrattnakvisal.gumroad.com/l/school-management-system"><strong>Get Full Source Code (Gumroad) ↗</strong></a> · <a href="https://github.com/Rattnakvisal/laravel-school-management-system">Showcase</a> · <a href="https://www.youtube.com/watch?v=4r9jV45D7Bk">Watch Demo ↗</a></p>
 </td>
 </tr>
 <tr>
@@ -142,7 +142,7 @@ An AI-assisted productivity workspace uniting a **Laravel 13 web app** and a **F
 | --- | --- | --- | --- |
 | **Task-Manager (WorkMind)** | Web & Android task workspace + AI | Laravel 13, Flutter, Sanctum, Gemini | [Repo](https://github.com/Rattnakvisal/Task-Manager) · [Live ↗](https://taskflow-ai-kh.vercel.app) |
 | **Library-Management-system** | University library circulation | ASP.NET Core 9, C#, EF Core, SQL Server | [Repo](https://github.com/Rattnakvisal/Library-Management-system) |
-| **school-management-system** | Role-based school operations | Laravel 12, MySQL 8, OAuth, Telegram OTP | [Repo](https://github.com/Rattnakvisal/school-management-system) |
+| **TechBridge (School Management)** | Role-based school operations | Laravel 12, MySQL 8, OAuth, Telegram OTP | [Get Source (Gumroad) ↗](https://chunrattnakvisal.gumroad.com/l/school-management-system) · [Showcase](https://github.com/Rattnakvisal/laravel-school-management-system) · [Demo ↗](https://www.youtube.com/watch?v=4r9jV45D7Bk) |
 | **Coffee-System (Purr's Coffee)** | Coffee shop POS & reporting | Laravel 12, MySQL, KHQR, Docker | [Repo](https://github.com/Rattnakvisal/Coffee-System) |
 | **Portfolio** | Personal developer portfolio | React, Vite, Tailwind CSS | [Repo](https://github.com/Rattnakvisal/Portfolio) · [Live ↗](https://portfolio-gvmm.onrender.com/) |
 | **Country-Explorer (Atlas)** | Country lookup & favorites UI | React, Tailwind 4, Motion, REST API | [Repo](https://github.com/Rattnakvisal/Country-Explorer) |
